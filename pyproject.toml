@@ -8,6 +8,7 @@ readme = "README.md"
 [tool.poetry.dependencies]
 python = "^3.13"
 requests = "^2.34.2"
+base-api = "^0.1.1"
 
 [build-system]
 requires = ["poetry-core"]

@@ -45,6 +45,20 @@ files = [
 ]
 
 [[package]]
+name = "base-api"
+version = "0.1.1"
+description = "Easily create maintainable API clients."
+optional = false
+python-versions = ">=3.5"
+groups = ["main"]
+files = [
+    {file = "base-api-0.1.1.tar.gz", hash = "sha256:72fcc06cabf46e8a63453b20df7b413d027da54831cbd44d1b75f72877951871"},
+]
+
+[package.dependencies]
+requests = ">=2.24.0,<3.0.0"
+
+[[package]]
 name = "black"
 version = "26.5.1"
 description = "The uncompromising code formatter."
@@ -659,4 +673,4 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.13"
-content-hash = "34c99051c989ccfa68085b278249e592b6cfbd54cc4cf7ebd3f2365f80932443"
+content-hash = "b68874ab528bcd9bdab084f5020db94f88996a55379a5a6a84e154a8a6e1df79"
