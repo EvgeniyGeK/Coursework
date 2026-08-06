@@ -10,7 +10,7 @@ def api_client():
 @pytest.fixture
 def fast_plane():
     """Фикстура быстрого самолета для тестов сравнения."""
-    return Aircraft(callsign="A1", origin_country="France", velocity=300.0, altitude=10000.0)
+    return Aircraft(callsign="A1", origin_country="France", velocity=300.0, altitude=15000.0)
 
 @pytest.fixture
 def slow_plane():
