@@ -12,12 +12,6 @@
         "altitude": 11277.6
     },
     {
-        "callsign": "TVF96RJ",
-        "origin_country": "France",
-        "velocity": 223.79,
-        "altitude": 8275.32
-    },
-    {
         "callsign": "TVF81AZ",
         "origin_country": "France",
         "velocity": 235.06,
@@ -48,18 +42,6 @@
         "altitude": 11590.02
     },
     {
-        "callsign": "TVF247A",
-        "origin_country": "France",
-        "velocity": 213.96,
-        "altitude": 11277.6
-    },
-    {
-        "callsign": "EJU65XF",
-        "origin_country": "Austria",
-        "velocity": 193.63,
-        "altitude": 3832.86
-    },
-    {
         "callsign": "MBU6CZ",
         "origin_country": "Estonia",
         "velocity": 233.15,
@@ -78,22 +60,10 @@
         "altitude": 11277.6
     },
     {
-        "callsign": "VOE66SP",
-        "origin_country": "Spain",
-        "velocity": 0.51,
-        "altitude": 0.0
-    },
-    {
         "callsign": "VOE5KB",
         "origin_country": "Spain",
         "velocity": 236.56,
         "altitude": 9753.6
-    },
-    {
-        "callsign": "EWG1SP",
-        "origin_country": "Germany",
-        "velocity": 200.43,
-        "altitude": 6713.22
     },
     {
         "callsign": "EWG3EV",
@@ -114,28 +84,10 @@
         "altitude": 0.0
     },
     {
-        "callsign": "EWG2B",
-        "origin_country": "Germany",
-        "velocity": 212.0,
-        "altitude": 6537.96
-    },
-    {
         "callsign": "DMFFB",
         "origin_country": "Germany",
         "velocity": 61.41,
         "altitude": 1295.4
-    },
-    {
-        "callsign": "AEE4CA",
-        "origin_country": "Greece",
-        "velocity": 132.92,
-        "altitude": 1333.5
-    },
-    {
-        "callsign": "AUA217N",
-        "origin_country": "Austria",
-        "velocity": 0.39,
-        "altitude": 0.0
     },
     {
         "callsign": "AEE25",
@@ -144,22 +96,10 @@
         "altitude": 0.0
     },
     {
-        "callsign": "EJU45WU",
-        "origin_country": "Austria",
-        "velocity": 192.97,
-        "altitude": 7010.4
-    },
-    {
         "callsign": "NSZ5715",
         "origin_country": "Sweden",
         "velocity": 222.48,
         "altitude": 11887.2
-    },
-    {
-        "callsign": "NSZ59T",
-        "origin_country": "Sweden",
-        "velocity": 120.79,
-        "altitude": 3962.4
     },
     {
         "callsign": "NOZ1308",
@@ -172,30 +112,6 @@
         "origin_country": "Hungary",
         "velocity": 221.42,
         "altitude": 10355.58
-    },
-    {
-        "callsign": "GPX600",
-        "origin_country": "Bulgaria",
-        "velocity": 97.26,
-        "altitude": 1676.4
-    },
-    {
-        "callsign": "IBE05BR",
-        "origin_country": "Spain",
-        "velocity": 214.74,
-        "altitude": 10675.62
-    },
-    {
-        "callsign": "BCS225P",
-        "origin_country": "Spain",
-        "velocity": 13.38,
-        "altitude": 0.0
-    },
-    {
-        "callsign": "EJU84YJ",
-        "origin_country": "Austria",
-        "velocity": 218.74,
-        "altitude": 9753.6
     },
     {
         "callsign": "EJU92MA",
@@ -270,22 +186,10 @@
         "altitude": 12496.8
     },
     {
-        "callsign": "SAS69X",
-        "origin_country": "Sweden",
-        "velocity": 0.0,
-        "altitude": 0.0
-    },
-    {
         "callsign": "SAS791",
         "origin_country": "Sweden",
         "velocity": 83.49,
         "altitude": 723.9
-    },
-    {
-        "callsign": "EJU15ML",
-        "origin_country": "Austria",
-        "velocity": 231.86,
-        "altitude": 11582.4
     },
     {
         "callsign": "WZZ17ZC",
@@ -306,12 +210,6 @@
         "altitude": 1501.14
     },
     {
-        "callsign": "ANA216",
-        "origin_country": "Japan",
-        "velocity": 261.32,
-        "altitude": 9022.08
-    },
-    {
         "callsign": "ANA232",
         "origin_country": "Japan",
         "velocity": 142.06,
@@ -330,18 +228,6 @@
         "altitude": 487.68
     },
     {
-        "callsign": "EJU34QD",
-        "origin_country": "Austria",
-        "velocity": 111.69,
-        "altitude": 1303.02
-    },
-    {
-        "callsign": "EJU49KY",
-        "origin_country": "Austria",
-        "velocity": 229.22,
-        "altitude": 11574.78
-    },
-    {
         "callsign": "NOZ1606",
         "origin_country": "Norway",
         "velocity": 201.54,
@@ -352,12 +238,6 @@
         "origin_country": "Spain",
         "velocity": 94.86,
         "altitude": 845.82
-    },
-    {
-        "callsign": "PGT1ET",
-        "origin_country": "Turkey",
-        "velocity": 137.5,
-        "altitude": 2423.16
     },
     {
         "callsign": "EXS26LE",
@@ -456,22 +336,10 @@
         "altitude": 1882.14
     },
     {
-        "callsign": "ANE11NY",
-        "origin_country": "Spain",
-        "velocity": 219.07,
-        "altitude": 10668.0
-    },
-    {
         "callsign": "FDX5034",
         "origin_country": "United States",
         "velocity": 228.93,
         "altitude": 5768.34
-    },
-    {
-        "callsign": "EZY21DU",
-        "origin_country": "United Kingdom",
-        "velocity": 205.39,
-        "altitude": 11277.6
     },
     {
         "callsign": "WMT3PH",
@@ -510,12 +378,6 @@
         "altitude": 8976.36
     },
     {
-        "callsign": "ANE51JJ",
-        "origin_country": "Spain",
-        "velocity": 223.98,
-        "altitude": 10668.0
-    },
-    {
         "callsign": "AIZ0912",
         "origin_country": "Romania",
         "velocity": 271.25,
@@ -526,12 +388,6 @@
         "origin_country": "France",
         "velocity": 194.08,
         "altitude": 6797.04
-    },
-    {
-        "callsign": "CCM10TY",
-        "origin_country": "France",
-        "velocity": 237.43,
-        "altitude": 10370.82
     },
     {
         "callsign": "CCM30VN",
@@ -564,18 +420,6 @@
         "altitude": 0.0
     },
     {
-        "callsign": "CCM37JW",
-        "origin_country": "France",
-        "velocity": 112.41,
-        "altitude": 1379.22
-    },
-    {
-        "callsign": "EJU79UM",
-        "origin_country": "Austria",
-        "velocity": 213.87,
-        "altitude": 9753.6
-    },
-    {
         "callsign": "AMQ335",
         "origin_country": "Bulgaria",
         "velocity": 238.72,
@@ -594,12 +438,6 @@
         "altitude": 11003.28
     },
     {
-        "callsign": "THY90Q",
-        "origin_country": "Turkey",
-        "velocity": 0.0,
-        "altitude": 0.0
-    },
-    {
         "callsign": "VOE2835",
         "origin_country": "Spain",
         "velocity": 234.93,
@@ -610,12 +448,6 @@
         "origin_country": "Spain",
         "velocity": 105.81,
         "altitude": 1386.84
-    },
-    {
-        "callsign": "ELY011",
-        "origin_country": "Israel",
-        "velocity": 243.89,
-        "altitude": 10965.18
     },
     {
         "callsign": "VOE3RE",
@@ -672,12 +504,6 @@
         "altitude": 0.0
     },
     {
-        "callsign": "RAM803L",
-        "origin_country": "Morocco",
-        "velocity": 217.51,
-        "altitude": 10668.0
-    },
-    {
         "callsign": "BEL9MV",
         "origin_country": "Belgium",
         "velocity": 8.23,
@@ -690,34 +516,10 @@
         "altitude": 3840.48
     },
     {
-        "callsign": "BEL7JV",
-        "origin_country": "Belgium",
-        "velocity": 227.31,
-        "altitude": 11285.22
-    },
-    {
-        "callsign": "BEL2ZH",
-        "origin_country": "Belgium",
-        "velocity": 0.0,
-        "altitude": 0.0
-    },
-    {
         "callsign": "BEL5ZF",
         "origin_country": "Belgium",
         "velocity": 232.92,
         "altitude": 7589.52
-    },
-    {
-        "callsign": "BEL8MN",
-        "origin_country": "Belgium",
-        "velocity": 65.27,
-        "altitude": 441.96
-    },
-    {
-        "callsign": "BEL3SG",
-        "origin_country": "Belgium",
-        "velocity": 165.65,
-        "altitude": 4419.6
     },
     {
         "callsign": "MEECMMS",
@@ -726,22 +528,10 @@
         "altitude": 762.0
     },
     {
-        "callsign": "RAM750P",
-        "origin_country": "Morocco",
-        "velocity": 255.05,
-        "altitude": 10477.5
-    },
-    {
         "callsign": "DRAG166",
         "origin_country": "Italy",
         "velocity": 75.7,
         "altitude": 541.02
-    },
-    {
-        "callsign": "DIPVD",
-        "origin_country": "Germany",
-        "velocity": 210.44,
-        "altitude": 8839.2
     },
     {
         "callsign": "CPA253",
@@ -756,18 +546,6 @@
         "altitude": 480.06
     },
     {
-        "callsign": "BEL4GV",
-        "origin_country": "Belgium",
-        "velocity": 206.82,
-        "altitude": 10058.4
-    },
-    {
-        "callsign": "BEL7AM",
-        "origin_country": "Belgium",
-        "velocity": 146.31,
-        "altitude": 4099.56
-    },
-    {
         "callsign": "BEL4CR",
         "origin_country": "Belgium",
         "velocity": 219.92,
@@ -778,12 +556,6 @@
         "origin_country": "Belgium",
         "velocity": 245.98,
         "altitude": 9639.3
-    },
-    {
-        "callsign": "CFE316",
-        "origin_country": "United Kingdom",
-        "velocity": 236.73,
-        "altitude": 10972.8
     },
     {
         "callsign": "BEL4WF",
@@ -807,30 +579,6 @@
         "callsign": "VOE4ST",
         "origin_country": "Spain",
         "velocity": 246.77,
-        "altitude": 11277.6
-    },
-    {
-        "callsign": "EZY607W",
-        "origin_country": "United Kingdom",
-        "velocity": 233.46,
-        "altitude": 10675.62
-    },
-    {
-        "callsign": "BEL1BT",
-        "origin_country": "Belgium",
-        "velocity": 166.11,
-        "altitude": 4686.3
-    },
-    {
-        "callsign": "RAM740X",
-        "origin_country": "Morocco",
-        "velocity": 243.91,
-        "altitude": 7802.88
-    },
-    {
-        "callsign": "RAM789H",
-        "origin_country": "Morocco",
-        "velocity": 225.01,
         "altitude": 11277.6
     },
     {
@@ -912,18 +660,6 @@
         "altitude": 10058.4
     },
     {
-        "callsign": "RAM771T",
-        "origin_country": "Morocco",
-        "velocity": 213.78,
-        "altitude": 11277.6
-    },
-    {
-        "callsign": "RAM833B",
-        "origin_country": "Morocco",
-        "velocity": 218.68,
-        "altitude": 11277.6
-    },
-    {
         "callsign": "SAS4729",
         "origin_country": "Sweden",
         "velocity": 230.96,
@@ -948,12 +684,6 @@
         "altitude": 1242.06
     },
     {
-        "callsign": "CHX53",
-        "origin_country": "Germany",
-        "velocity": 18.89,
-        "altitude": 106.68
-    },
-    {
         "callsign": "JFA99X",
         "origin_country": "Luxembourg",
         "velocity": 5.4,
@@ -970,18 +700,6 @@
         "origin_country": "France",
         "velocity": 53.05,
         "altitude": 624.84
-    },
-    {
-        "callsign": "UAE34E",
-        "origin_country": "United Arab Emirates",
-        "velocity": 236.05,
-        "altitude": 9753.6
-    },
-    {
-        "callsign": "RAM851W",
-        "origin_country": "Morocco",
-        "velocity": 223.35,
-        "altitude": 11277.6
     },
     {
         "callsign": "JFA61C",
@@ -1008,18 +726,6 @@
         "altitude": 10066.02
     },
     {
-        "callsign": "CHX75",
-        "origin_country": "Germany",
-        "velocity": 8.44,
-        "altitude": 38.1
-    },
-    {
-        "callsign": "IBE0580",
-        "origin_country": "Spain",
-        "velocity": 215.8,
-        "altitude": 11277.6
-    },
-    {
         "callsign": "EWG66L",
         "origin_country": "Germany",
         "velocity": 241.4,
@@ -1032,22 +738,10 @@
         "altitude": 7018.02
     },
     {
-        "callsign": "EWG34EM",
-        "origin_country": "Germany",
-        "velocity": 0.0,
-        "altitude": 0.0
-    },
-    {
         "callsign": "BAW333",
         "origin_country": "United Kingdom",
         "velocity": 211.54,
         "altitude": 9304.02
-    },
-    {
-        "callsign": "AIA6412",
-        "origin_country": "France",
-        "velocity": 197.65,
-        "altitude": 7749.54
     },
     {
         "callsign": "CHX51",
@@ -1104,22 +798,10 @@
         "altitude": 0.0
     },
     {
-        "callsign": "DLH279",
-        "origin_country": "Italy",
-        "velocity": 223.9,
-        "altitude": 9144.0
-    },
-    {
         "callsign": "VLG9GD",
         "origin_country": "Spain",
         "velocity": 262.55,
         "altitude": 8412.48
-    },
-    {
-        "callsign": "VLG2MX",
-        "origin_country": "Spain",
-        "velocity": 213.96,
-        "altitude": 10850.88
     },
     {
         "callsign": "LOT348",
@@ -1182,18 +864,6 @@
         "altitude": 8145.78
     },
     {
-        "callsign": "FIN7FG",
-        "origin_country": "Finland",
-        "velocity": 261.52,
-        "altitude": 10972.8
-    },
-    {
-        "callsign": "FIN8JD",
-        "origin_country": "Finland",
-        "velocity": 261.14,
-        "altitude": 10934.7
-    },
-    {
         "callsign": "VVV441",
         "origin_country": "Portugal",
         "velocity": 184.11,
@@ -1230,12 +900,6 @@
         "altitude": 0.0
     },
     {
-        "callsign": "ITI118",
-        "origin_country": "Spain",
-        "velocity": 1.8,
-        "altitude": 0.0
-    },
-    {
         "callsign": "RAM801F",
         "origin_country": "Morocco",
         "velocity": 192.66,
@@ -1260,22 +924,10 @@
         "altitude": 11277.6
     },
     {
-        "callsign": "RAM664Y",
-        "origin_country": "Morocco",
-        "velocity": 185.28,
-        "altitude": 3345.18
-    },
-    {
         "callsign": "HBKTR",
         "origin_country": "Switzerland",
         "velocity": 73.22,
         "altitude": 1645.92
-    },
-    {
-        "callsign": "VLG23BJ",
-        "origin_country": "Spain",
-        "velocity": 248.73,
-        "altitude": 10972.8
     },
     {
         "callsign": "EZY12EU",
@@ -1288,12 +940,6 @@
         "origin_country": "Singapore",
         "velocity": 231.51,
         "altitude": 12192.0
-    },
-    {
-        "callsign": "LGL9737",
-        "origin_country": "Luxembourg",
-        "velocity": 158.58,
-        "altitude": 6187.44
     },
     {
         "callsign": "LGL9473",
@@ -1312,30 +958,6 @@
         "origin_country": "United Kingdom",
         "velocity": 185.77,
         "altitude": 3550.92
-    },
-    {
-        "callsign": "BEL6HI",
-        "origin_country": "Latvia",
-        "velocity": 206.05,
-        "altitude": 7155.18
-    },
-    {
-        "callsign": "BEL4HU",
-        "origin_country": "Latvia",
-        "velocity": 245.99,
-        "altitude": 8839.2
-    },
-    {
-        "callsign": "SWR2PH",
-        "origin_country": "Latvia",
-        "velocity": 83.8,
-        "altitude": 1097.28
-    },
-    {
-        "callsign": "BTI9YF",
-        "origin_country": "Latvia",
-        "velocity": 228.11,
-        "altitude": 8092.44
     },
     {
         "callsign": "BIRD154",
@@ -1422,12 +1044,6 @@
         "altitude": 10972.8
     },
     {
-        "callsign": "SWR1AM",
-        "origin_country": "Latvia",
-        "velocity": 171.14,
-        "altitude": 3147.06
-    },
-    {
         "callsign": "ASL73J",
         "origin_country": "Latvia",
         "velocity": 87.92,
@@ -1476,12 +1092,6 @@
         "altitude": 426.72
     },
     {
-        "callsign": "AFR65JZ",
-        "origin_country": "France",
-        "velocity": 242.7,
-        "altitude": 10568.94
-    },
-    {
         "callsign": "RYR4KL",
         "origin_country": "Ireland",
         "velocity": 200.85,
@@ -1497,24 +1107,6 @@
         "callsign": "AFR73PJ",
         "origin_country": "France",
         "velocity": 0.0,
-        "altitude": 0.0
-    },
-    {
-        "callsign": "AFR71FP",
-        "origin_country": "France",
-        "velocity": 169.31,
-        "altitude": 3451.86
-    },
-    {
-        "callsign": "TVS52A",
-        "origin_country": "Czech Republic",
-        "velocity": 234.33,
-        "altitude": 11277.6
-    },
-    {
-        "callsign": "AP1",
-        "origin_country": "Germany",
-        "velocity": 4.63,
         "altitude": 0.0
     },
     {
@@ -1596,21 +1188,9 @@
         "altitude": 769.62
     },
     {
-        "callsign": "IBE05EM",
-        "origin_country": "Spain",
-        "velocity": 14.4,
-        "altitude": 0.0
-    },
-    {
         "callsign": "CFG5DL",
         "origin_country": "Lithuania",
         "velocity": 211.24,
-        "altitude": 10660.38
-    },
-    {
-        "callsign": "RJA112",
-        "origin_country": "Jordan",
-        "velocity": 275.82,
         "altitude": 10660.38
     },
     {
@@ -1722,12 +1302,6 @@
         "altitude": 0.0
     },
     {
-        "callsign": "RYR1DC",
-        "origin_country": "Ireland",
-        "velocity": 211.43,
-        "altitude": 5478.78
-    },
-    {
         "callsign": "SAMU30",
         "origin_country": "France",
         "velocity": 68.11,
@@ -1770,12 +1344,6 @@
         "altitude": 365.76
     },
     {
-        "callsign": "EWG6ND",
-        "origin_country": "Lithuania",
-        "velocity": 265.4,
-        "altitude": 10668.0
-    },
-    {
         "callsign": "TVF58QF",
         "origin_country": "France",
         "velocity": 3.34,
@@ -1788,22 +1356,10 @@
         "altitude": 9448.8
     },
     {
-        "callsign": "TVF88TD",
-        "origin_country": "France",
-        "velocity": 231.37,
-        "altitude": 11582.4
-    },
-    {
         "callsign": "TRA94J",
         "origin_country": "France",
         "velocity": 238.19,
         "altitude": 11582.4
-    },
-    {
-        "callsign": "TVF83YX",
-        "origin_country": "France",
-        "velocity": 178.07,
-        "altitude": 3200.4
     },
     {
         "callsign": "TVF8027",
@@ -1842,22 +1398,10 @@
         "altitude": 11887.2
     },
     {
-        "callsign": "QTR037",
-        "origin_country": "Qatar",
-        "velocity": 238.68,
-        "altitude": 10972.8
-    },
-    {
         "callsign": "D2ANG",
         "origin_country": "Angola",
         "velocity": 221.31,
         "altitude": 11887.2
-    },
-    {
-        "callsign": "FIN01AD",
-        "origin_country": "Spain",
-        "velocity": 218.85,
-        "altitude": 7193.28
     },
     {
         "callsign": "DENTG",
@@ -1884,12 +1428,6 @@
         "altitude": 10058.4
     },
     {
-        "callsign": "EZY32KL",
-        "origin_country": "United Kingdom",
-        "velocity": 226.52,
-        "altitude": 11277.6
-    },
-    {
         "callsign": "EFW26CX",
         "origin_country": "United Kingdom",
         "velocity": 210.54,
@@ -1902,24 +1440,6 @@
         "altitude": 10675.62
     },
     {
-        "callsign": "EJU79BG",
-        "origin_country": "Austria",
-        "velocity": 167.47,
-        "altitude": 6248.4
-    },
-    {
-        "callsign": "CCA958",
-        "origin_country": "China",
-        "velocity": 175.09,
-        "altitude": 3383.28
-    },
-    {
-        "callsign": "EXS53HJ",
-        "origin_country": "United Kingdom",
-        "velocity": 229.63,
-        "altitude": 11887.2
-    },
-    {
         "callsign": "GFRGP",
         "origin_country": "United Kingdom",
         "velocity": 69.58,
@@ -1930,12 +1450,6 @@
         "origin_country": "United Kingdom",
         "velocity": 153.21,
         "altitude": 3116.58
-    },
-    {
-        "callsign": "EZY26JP",
-        "origin_country": "United Kingdom",
-        "velocity": 240.13,
-        "altitude": 11285.22
     },
     {
         "callsign": "EXS2VM",
@@ -1986,12 +1500,6 @@
         "altitude": 11277.6
     },
     {
-        "callsign": "RYR2DD",
-        "origin_country": "Poland",
-        "velocity": 220.15,
-        "altitude": 11277.6
-    },
-    {
         "callsign": "FSF707K",
         "origin_country": "Finland",
         "velocity": 135.91,
@@ -2020,12 +1528,6 @@
         "origin_country": "Spain",
         "velocity": 229.34,
         "altitude": 11277.6
-    },
-    {
-        "callsign": "EJU53KC",
-        "origin_country": "Austria",
-        "velocity": 261.64,
-        "altitude": 10965.18
     },
     {
         "callsign": "TOM2NM",
@@ -2106,12 +1608,6 @@
         "altitude": 0.0
     },
     {
-        "callsign": "QTR33W",
-        "origin_country": "Qatar",
-        "velocity": 239.23,
-        "altitude": 11582.4
-    },
-    {
         "callsign": "EJU51PN",
         "origin_country": "Austria",
         "velocity": 209.58,
@@ -2142,12 +1638,6 @@
         "altitude": 11277.6
     },
     {
-        "callsign": "BAW579V",
-        "origin_country": "United Kingdom",
-        "velocity": 134.27,
-        "altitude": 2545.08
-    },
-    {
         "callsign": "IBE07WR",
         "origin_country": "Spain",
         "velocity": 255.42,
@@ -2166,28 +1656,10 @@
         "altitude": 137.16
     },
     {
-        "callsign": "IBS1863",
-        "origin_country": "Spain",
-        "velocity": 247.98,
-        "altitude": 10980.42
-    },
-    {
         "callsign": "EJU764B",
         "origin_country": "Austria",
         "velocity": 89.53,
         "altitude": 579.12
-    },
-    {
-        "callsign": "AFR76QE",
-        "origin_country": "France",
-        "velocity": 92.33,
-        "altitude": 1181.1
-    },
-    {
-        "callsign": "AFR21MU",
-        "origin_country": "France",
-        "velocity": 11.83,
-        "altitude": 0.0
     },
     {
         "callsign": "AFR32FK",
@@ -2202,58 +1674,10 @@
         "altitude": 304.8
     },
     {
-        "callsign": "SWR7DC",
-        "origin_country": "Switzerland",
-        "velocity": 0.0,
-        "altitude": 0.0
-    },
-    {
-        "callsign": "SWR115Y",
-        "origin_country": "Switzerland",
-        "velocity": 154.93,
-        "altitude": 5219.7
-    },
-    {
-        "callsign": "TAP563",
-        "origin_country": "Portugal",
-        "velocity": 197.94,
-        "altitude": 11277.6
-    },
-    {
-        "callsign": "TAP93ZS",
-        "origin_country": "Portugal",
-        "velocity": 191.05,
-        "altitude": 6957.06
-    },
-    {
-        "callsign": "SWR1PX",
-        "origin_country": "Switzerland",
-        "velocity": 233.09,
-        "altitude": 9555.48
-    },
-    {
         "callsign": "DLH73H",
         "origin_country": "Germany",
         "velocity": 235.11,
         "altitude": 10980.42
-    },
-    {
-        "callsign": "DLH6YJ",
-        "origin_country": "Germany",
-        "velocity": 151.52,
-        "altitude": 2407.92
-    },
-    {
-        "callsign": "DLH62A",
-        "origin_country": "Germany",
-        "velocity": 227.86,
-        "altitude": 10363.2
-    },
-    {
-        "callsign": "DLH03W",
-        "origin_country": "Germany",
-        "velocity": 255.51,
-        "altitude": 10675.62
     },
     {
         "callsign": "DLH2F",
@@ -2274,28 +1698,10 @@
         "altitude": 10363.2
     },
     {
-        "callsign": "DLH17P",
-        "origin_country": "Germany",
-        "velocity": 234.11,
-        "altitude": 10965.18
-    },
-    {
         "callsign": "OOLVM",
         "origin_country": "Belgium",
         "velocity": 59.13,
         "altitude": 601.98
-    },
-    {
-        "callsign": "DRAGO741",
-        "origin_country": "France",
-        "velocity": 62.77,
-        "altitude": 1783.08
-    },
-    {
-        "callsign": "MILAN80",
-        "origin_country": "France",
-        "velocity": 129.18,
-        "altitude": 2430.78
     },
     {
         "callsign": "DLH4H",
@@ -2310,40 +1716,10 @@
         "altitude": 11285.22
     },
     {
-        "callsign": "DLH99M",
-        "origin_country": "Germany",
-        "velocity": 146.53,
-        "altitude": 2354.58
-    },
-    {
-        "callsign": "DRAG381",
-        "origin_country": "France",
-        "velocity": 58.71,
-        "altitude": 518.16
-    },
-    {
-        "callsign": "DLH7MN",
-        "origin_country": "Germany",
-        "velocity": 0.0,
-        "altitude": 0.0
-    },
-    {
-        "callsign": "DLH06N",
-        "origin_country": "Germany",
-        "velocity": 66.01,
-        "altitude": 274.32
-    },
-    {
         "callsign": "HBCDE",
         "origin_country": "Switzerland",
         "velocity": 71.75,
         "altitude": 3169.92
-    },
-    {
-        "callsign": "FGGQU",
-        "origin_country": "France",
-        "velocity": 29.61,
-        "altitude": 121.92
     },
     {
         "callsign": "DRAGO13",
@@ -2364,28 +1740,10 @@
         "altitude": 266.7
     },
     {
-        "callsign": "DLH09P",
-        "origin_country": "Germany",
-        "velocity": 20.06,
-        "altitude": 0.0
-    },
-    {
         "callsign": "DLH6K",
         "origin_country": "Germany",
         "velocity": 2.31,
         "altitude": 388.62
-    },
-    {
-        "callsign": "DLH3FT",
-        "origin_country": "Germany",
-        "velocity": 3.09,
-        "altitude": 0.0
-    },
-    {
-        "callsign": "DLH2PV",
-        "origin_country": "Germany",
-        "velocity": 0.39,
-        "altitude": 0.0
     },
     {
         "callsign": "BCS35P",
@@ -2418,12 +1776,6 @@
         "altitude": 10668.0
     },
     {
-        "callsign": "BAW577",
-        "origin_country": "United Kingdom",
-        "velocity": 212.56,
-        "altitude": 10668.0
-    },
-    {
         "callsign": "BAW669R",
         "origin_country": "United Kingdom",
         "velocity": 217.9,
@@ -2434,12 +1786,6 @@
         "origin_country": "Germany",
         "velocity": 88.21,
         "altitude": 685.8
-    },
-    {
-        "callsign": "AEA87NM",
-        "origin_country": "Spain",
-        "velocity": 223.16,
-        "altitude": 11277.6
     },
     {
         "callsign": "LBT247",
@@ -2454,12 +1800,6 @@
         "altitude": 4686.3
     },
     {
-        "callsign": "TVF49FX",
-        "origin_country": "France",
-        "velocity": 245.98,
-        "altitude": 11277.6
-    },
-    {
         "callsign": "FSF267S",
         "origin_country": "Finland",
         "velocity": 131.18,
@@ -2470,12 +1810,6 @@
         "origin_country": "United Kingdom",
         "velocity": 169.95,
         "altitude": 7924.8
-    },
-    {
-        "callsign": "EXS2YU",
-        "origin_country": "United Kingdom",
-        "velocity": 228.46,
-        "altitude": 11277.6
     },
     {
         "callsign": "CFG525",
@@ -2490,28 +1824,10 @@
         "altitude": 0.0
     },
     {
-        "callsign": "AFR1227",
-        "origin_country": "France",
-        "velocity": 226.82,
-        "altitude": 8442.96
-    },
-    {
         "callsign": "AFR34ZZ",
         "origin_country": "France",
         "velocity": 239.06,
         "altitude": 10058.4
-    },
-    {
-        "callsign": "AFR1585",
-        "origin_country": "France",
-        "velocity": 222.44,
-        "altitude": 12192.0
-    },
-    {
-        "callsign": "LHX1145",
-        "origin_country": "Germany",
-        "velocity": 136.82,
-        "altitude": 2194.56
     },
     {
         "callsign": "RTT8",
@@ -2538,18 +1854,6 @@
         "altitude": 1120.14
     },
     {
-        "callsign": "AFR44SZ",
-        "origin_country": "France",
-        "velocity": 3.09,
-        "altitude": 0.0
-    },
-    {
-        "callsign": "AFR99GT",
-        "origin_country": "France",
-        "velocity": 66.05,
-        "altitude": 83.82
-    },
-    {
         "callsign": "DLH51H",
         "origin_country": "Germany",
         "velocity": 259.16,
@@ -2560,24 +1864,6 @@
         "origin_country": "Germany",
         "velocity": 257.08,
         "altitude": 11285.22
-    },
-    {
-        "callsign": "FWZNU",
-        "origin_country": "France",
-        "velocity": 0.0,
-        "altitude": 0.0
-    },
-    {
-        "callsign": "DLH583",
-        "origin_country": "Germany",
-        "velocity": 75.38,
-        "altitude": 228.6
-    },
-    {
-        "callsign": "DLH4UP",
-        "origin_country": "Germany",
-        "velocity": 1.03,
-        "altitude": 0.0
     },
     {
         "callsign": "BAW336",
@@ -2602,12 +1888,6 @@
         "origin_country": "Algeria",
         "velocity": 235.64,
         "altitude": 11277.6
-    },
-    {
-        "callsign": "DAH1082",
-        "origin_country": "Algeria",
-        "velocity": 208.02,
-        "altitude": 5615.94
     },
     {
         "callsign": "DAH1081",
@@ -2694,34 +1974,10 @@
         "altitude": 10058.4
     },
     {
-        "callsign": "EDW315D",
-        "origin_country": "Switzerland",
-        "velocity": 66.75,
-        "altitude": 685.8
-    },
-    {
-        "callsign": "EDW36BD",
-        "origin_country": "Switzerland",
-        "velocity": 251.38,
-        "altitude": 11269.98
-    },
-    {
-        "callsign": "DLH36M",
-        "origin_country": "Germany",
-        "velocity": 242.58,
-        "altitude": 10363.2
-    },
-    {
         "callsign": "DLH11F",
         "origin_country": "Germany",
         "velocity": 91.37,
         "altitude": 670.56
-    },
-    {
-        "callsign": "DLH42Y",
-        "origin_country": "Germany",
-        "velocity": 172.48,
-        "altitude": 3192.78
     },
     {
         "callsign": "TVF87PU",
@@ -2748,28 +2004,10 @@
         "altitude": 0.0
     },
     {
-        "callsign": "DLH05E",
-        "origin_country": "Germany",
-        "velocity": 258.33,
-        "altitude": 10972.8
-    },
-    {
         "callsign": "DLH2ET",
         "origin_country": "Germany",
         "velocity": 241.18,
         "altitude": 10668.0
-    },
-    {
-        "callsign": "EWG36MP",
-        "origin_country": "Germany",
-        "velocity": 255.73,
-        "altitude": 10980.42
-    },
-    {
-        "callsign": "SWR4ET",
-        "origin_country": "Switzerland",
-        "velocity": 7.72,
-        "altitude": 0.0
     },
     {
         "callsign": "CFG4CH",
@@ -2790,28 +2028,10 @@
         "altitude": 0.0
     },
     {
-        "callsign": "SWR2GX",
-        "origin_country": "Switzerland",
-        "velocity": 112.32,
-        "altitude": 2308.86
-    },
-    {
-        "callsign": "TAP438T",
-        "origin_country": "Portugal",
-        "velocity": 260.67,
-        "altitude": 10972.8
-    },
-    {
         "callsign": "TAP69UX",
         "origin_country": "Portugal",
         "velocity": 100.5,
         "altitude": 1310.64
-    },
-    {
-        "callsign": "EJU91EY",
-        "origin_country": "Austria",
-        "velocity": 209.93,
-        "altitude": 9753.6
     },
     {
         "callsign": "EJU98ZU",
@@ -2844,12 +2064,6 @@
         "altitude": 11277.6
     },
     {
-        "callsign": "SWR4Q",
-        "origin_country": "Switzerland",
-        "velocity": 0.0,
-        "altitude": 0.0
-    },
-    {
         "callsign": "SWR1MH",
         "origin_country": "Switzerland",
         "velocity": 238.98,
@@ -2874,12 +2088,6 @@
         "altitude": 10668.0
     },
     {
-        "callsign": "AFR18NL",
-        "origin_country": "France",
-        "velocity": 131.21,
-        "altitude": 1432.56
-    },
-    {
         "callsign": "AFR99MY",
         "origin_country": "France",
         "velocity": 10.29,
@@ -2892,22 +2100,10 @@
         "altitude": 0.0
     },
     {
-        "callsign": "TAP44BR",
-        "origin_country": "Portugal",
-        "velocity": 0.06,
-        "altitude": 0.0
-    },
-    {
         "callsign": "TAP863Y",
         "origin_country": "Portugal",
         "velocity": 229.4,
         "altitude": 11277.6
-    },
-    {
-        "callsign": "TAP94VA",
-        "origin_country": "Portugal",
-        "velocity": 224.35,
-        "altitude": 10668.0
     },
     {
         "callsign": "DEPGL",
@@ -2932,30 +2128,6 @@
         "origin_country": "United Kingdom",
         "velocity": 261.97,
         "altitude": 10668.0
-    },
-    {
-        "callsign": "AFR18RK",
-        "origin_country": "France",
-        "velocity": 64.0,
-        "altitude": 167.64
-    },
-    {
-        "callsign": "AFR72KQ",
-        "origin_country": "France",
-        "velocity": 159.49,
-        "altitude": 2659.38
-    },
-    {
-        "callsign": "AFR7325",
-        "origin_country": "France",
-        "velocity": 143.91,
-        "altitude": 2887.98
-    },
-    {
-        "callsign": "AFR1060",
-        "origin_country": "France",
-        "velocity": 236.9,
-        "altitude": 10066.02
     },
     {
         "callsign": "FHULQ",
@@ -3000,12 +2172,6 @@
         "altitude": 9448.8
     },
     {
-        "callsign": "RYR86NE",
-        "origin_country": "Ireland",
-        "velocity": 209.68,
-        "altitude": 5791.2
-    },
-    {
         "callsign": "RYR303F",
         "origin_country": "Ireland",
         "velocity": 229.48,
@@ -3022,18 +2188,6 @@
         "origin_country": "Ireland",
         "velocity": 221.75,
         "altitude": 11277.6
-    },
-    {
-        "callsign": "GUSTI2",
-        "origin_country": "Switzerland",
-        "velocity": 20.06,
-        "altitude": 0.0
-    },
-    {
-        "callsign": "ORION1",
-        "origin_country": "Switzerland",
-        "velocity": 7.72,
-        "altitude": 0.0
     },
     {
         "callsign": "RYR96GG",
@@ -3081,18 +2235,6 @@
         "callsign": "TRA32A",
         "origin_country": "Kingdom of the Netherlands",
         "velocity": 213.26,
-        "altitude": 11277.6
-    },
-    {
-        "callsign": "3AMPJ",
-        "origin_country": "Monaco",
-        "velocity": 0.0,
-        "altitude": 0.0
-    },
-    {
-        "callsign": "RYR86JJ",
-        "origin_country": "Ireland",
-        "velocity": 243.18,
         "altitude": 11277.6
     },
     {
@@ -3180,18 +2322,6 @@
         "altitude": 10972.8
     },
     {
-        "callsign": "ALK503",
-        "origin_country": "Sri Lanka",
-        "velocity": 217.82,
-        "altitude": 12192.0
-    },
-    {
-        "callsign": "RYR5SR",
-        "origin_country": "Ireland",
-        "velocity": 221.57,
-        "altitude": 11277.6
-    },
-    {
         "callsign": "ITY1604",
         "origin_country": "Ireland",
         "velocity": 82.32,
@@ -3252,22 +2382,10 @@
         "altitude": 182.88
     },
     {
-        "callsign": "HBVGJ",
-        "origin_country": "Switzerland",
-        "velocity": 160.7,
-        "altitude": 6926.58
-    },
-    {
         "callsign": "TAR701",
         "origin_country": "Tunisia",
         "velocity": 229.53,
         "altitude": 11010.9
-    },
-    {
-        "callsign": "TAR655",
-        "origin_country": "Tunisia",
-        "velocity": 0.64,
-        "altitude": 0.0
     },
     {
         "callsign": "RYR80JR",
@@ -3298,12 +2416,6 @@
         "origin_country": "Germany",
         "velocity": 57.31,
         "altitude": 312.42
-    },
-    {
-        "callsign": "AFR33EP",
-        "origin_country": "France",
-        "velocity": 78.48,
-        "altitude": 449.58
     },
     {
         "callsign": "DCS606",
@@ -3414,12 +2526,6 @@
         "altitude": 10972.8
     },
     {
-        "callsign": "SXS2HM",
-        "origin_country": "Turkey",
-        "velocity": 217.98,
-        "altitude": 11582.4
-    },
-    {
         "callsign": "KLM88B",
         "origin_country": "Kingdom of the Netherlands",
         "velocity": 228.43,
@@ -3480,12 +2586,6 @@
         "altitude": 7315.2
     },
     {
-        "callsign": "EZY63AE",
-        "origin_country": "United Kingdom",
-        "velocity": 234.61,
-        "altitude": 10668.0
-    },
-    {
         "callsign": "VOE85KX",
         "origin_country": "Spain",
         "velocity": 126.52,
@@ -3516,12 +2616,6 @@
         "altitude": 0.0
     },
     {
-        "callsign": "AFR1605",
-        "origin_country": "France",
-        "velocity": 162.05,
-        "altitude": 4716.78
-    },
-    {
         "callsign": "IBE04EY",
         "origin_country": "Spain",
         "velocity": 218.28,
@@ -3538,18 +2632,6 @@
         "origin_country": "Poland",
         "velocity": 65.79,
         "altitude": 335.28
-    },
-    {
-        "callsign": "IBE07PM",
-        "origin_country": "Spain",
-        "velocity": 252.03,
-        "altitude": 11582.4
-    },
-    {
-        "callsign": "AEA82JD",
-        "origin_country": "Spain",
-        "velocity": 223.87,
-        "altitude": 11887.2
     },
     {
         "callsign": "IMIAW",
@@ -3570,12 +2652,6 @@
         "altitude": 11887.2
     },
     {
-        "callsign": "IBSAL",
-        "origin_country": "Italy",
-        "velocity": 32.93,
-        "altitude": 152.4
-    },
-    {
         "callsign": "IXR800",
         "origin_country": "France",
         "velocity": 136.26,
@@ -3591,12 +2667,6 @@
         "callsign": "LOT4CN",
         "origin_country": "Poland",
         "velocity": 9.26,
-        "altitude": 0.0
-    },
-    {
-        "callsign": "LA5",
-        "origin_country": "France",
-        "velocity": 0.0,
         "altitude": 0.0
     },
     {
@@ -3654,12 +2724,6 @@
         "altitude": 1813.56
     },
     {
-        "callsign": "EZY28PH",
-        "origin_country": "United Kingdom",
-        "velocity": 214.13,
-        "altitude": 10858.5
-    },
-    {
         "callsign": "TVF51SD",
         "origin_country": "France",
         "velocity": 253.99,
@@ -3696,22 +2760,10 @@
         "altitude": 10058.4
     },
     {
-        "callsign": "MSR801",
-        "origin_country": "Egypt",
-        "velocity": 218.23,
-        "altitude": 11590.02
-    },
-    {
         "callsign": "HBKGP",
         "origin_country": "Switzerland",
         "velocity": 48.35,
         "altitude": 1280.16
-    },
-    {
-        "callsign": "EZS27FR",
-        "origin_country": "Switzerland",
-        "velocity": 226.85,
-        "altitude": 7505.7
     },
     {
         "callsign": "EZS25BW",
@@ -3750,12 +2802,6 @@
         "altitude": 8831.58
     },
     {
-        "callsign": "BCS216P",
-        "origin_country": "Spain",
-        "velocity": 240.21,
-        "altitude": 12199.62
-    },
-    {
         "callsign": "EZS62YX",
         "origin_country": "Switzerland",
         "velocity": 213.06,
@@ -3766,12 +2812,6 @@
         "origin_country": "Malta",
         "velocity": 230.49,
         "altitude": 11277.6
-    },
-    {
-        "callsign": "EZS82KM",
-        "origin_country": "Switzerland",
-        "velocity": 221.46,
-        "altitude": 7277.1
     },
     {
         "callsign": "EZS41MU",
@@ -3790,12 +2830,6 @@
         "origin_country": "United Kingdom",
         "velocity": 212.87,
         "altitude": 6316.98
-    },
-    {
-        "callsign": "WMT376",
-        "origin_country": "Malta",
-        "velocity": 234.37,
-        "altitude": 9486.9
     },
     {
         "callsign": "FIN1778",
@@ -3864,12 +2898,6 @@
         "altitude": 10972.8
     },
     {
-        "callsign": "IBE0676",
-        "origin_country": "Spain",
-        "velocity": 235.4,
-        "altitude": 11285.22
-    },
-    {
         "callsign": "ITY337",
         "origin_country": "Ireland",
         "velocity": 118.28,
@@ -3904,18 +2932,6 @@
         "origin_country": "Ireland",
         "velocity": 203.26,
         "altitude": 5791.2
-    },
-    {
-        "callsign": "CCA897",
-        "origin_country": "China",
-        "velocity": 168.88,
-        "altitude": 5852.16
-    },
-    {
-        "callsign": "AEA26LC",
-        "origin_country": "Spain",
-        "velocity": 214.69,
-        "altitude": 11277.6
     },
     {
         "callsign": "ANE97CX",
@@ -3978,24 +2994,6 @@
         "altitude": 10363.2
     },
     {
-        "callsign": "EWG5R",
-        "origin_country": "Malta",
-        "velocity": 231.01,
-        "altitude": 11277.6
-    },
-    {
-        "callsign": "AEA11HB",
-        "origin_country": "Spain",
-        "velocity": 208.76,
-        "altitude": 11277.6
-    },
-    {
-        "callsign": "RYR40HP",
-        "origin_country": "Ireland",
-        "velocity": 265.56,
-        "altitude": 7338.06
-    },
-    {
         "callsign": "RYR538B",
         "origin_country": "Ireland",
         "velocity": 101.49,
@@ -4008,34 +3006,10 @@
         "altitude": 11582.4
     },
     {
-        "callsign": "ITY1198",
-        "origin_country": "Ireland",
-        "velocity": 0.9,
-        "altitude": 0.0
-    },
-    {
-        "callsign": "SAMU80",
-        "origin_country": "France",
-        "velocity": 55.34,
-        "altitude": 289.56
-    },
-    {
         "callsign": "VLG74QH",
         "origin_country": "Spain",
         "velocity": 194.14,
         "altitude": 10614.66
-    },
-    {
-        "callsign": "JAF9FB",
-        "origin_country": "Belgium",
-        "velocity": 238.44,
-        "altitude": 11582.4
-    },
-    {
-        "callsign": "FHCGG",
-        "origin_country": "France",
-        "velocity": 80.86,
-        "altitude": 1013.46
     },
     {
         "callsign": "VLG68KP",
@@ -4048,12 +3022,6 @@
         "origin_country": "Denmark",
         "velocity": 252.21,
         "altitude": 11277.6
-    },
-    {
-        "callsign": "EWG80BG",
-        "origin_country": "Malta",
-        "velocity": 228.38,
-        "altitude": 11887.2
     },
     {
         "callsign": "EWG48K",
@@ -4110,12 +3078,6 @@
         "altitude": 1645.92
     },
     {
-        "callsign": "ANE89UJ",
-        "origin_country": "Spain",
-        "velocity": 221.73,
-        "altitude": 11277.6
-    },
-    {
         "callsign": "RYR7WK",
         "origin_country": "Ireland",
         "velocity": 232.34,
@@ -4137,18 +3099,6 @@
         "callsign": "VOE911S",
         "origin_country": "Spain",
         "velocity": 252.92,
-        "altitude": 10972.8
-    },
-    {
-        "callsign": "VLG3XD",
-        "origin_country": "Spain",
-        "velocity": 263.31,
-        "altitude": 9144.0
-    },
-    {
-        "callsign": "BAW607M",
-        "origin_country": "United Kingdom",
-        "velocity": 219.76,
         "altitude": 10972.8
     },
     {
@@ -4176,22 +3126,10 @@
         "altitude": 11277.6
     },
     {
-        "callsign": "ITY165",
-        "origin_country": "Ireland",
-        "velocity": 249.85,
-        "altitude": 11887.2
-    },
-    {
         "callsign": "RYR36AQ",
         "origin_country": "Ireland",
         "velocity": 244.87,
         "altitude": 11277.6
-    },
-    {
-        "callsign": "RYR61ME",
-        "origin_country": "Ireland",
-        "velocity": 255.11,
-        "altitude": 11582.4
     },
     {
         "callsign": "SEY1007",
@@ -4263,12 +3201,6 @@
         "callsign": "EZY58NY",
         "origin_country": "United Kingdom",
         "velocity": 245.45,
-        "altitude": 10363.2
-    },
-    {
-        "callsign": "RYR99SH",
-        "origin_country": "Malta",
-        "velocity": 244.33,
         "altitude": 10363.2
     },
     {
@@ -4446,12 +3378,6 @@
         "altitude": 11277.6
     },
     {
-        "callsign": "LOG9CT",
-        "origin_country": "United Kingdom",
-        "velocity": 17.49,
-        "altitude": 0.0
-    },
-    {
         "callsign": "EAI8C",
         "origin_country": "Ireland",
         "velocity": 81.23,
@@ -4464,18 +3390,6 @@
         "altitude": 11887.2
     },
     {
-        "callsign": "ASL49U",
-        "origin_country": "Serbia",
-        "velocity": 215.16,
-        "altitude": 10370.82
-    },
-    {
-        "callsign": "ITY358",
-        "origin_country": "Ireland",
-        "velocity": 174.88,
-        "altitude": 6568.44
-    },
-    {
         "callsign": "RYR14SC",
         "origin_country": "Ireland",
         "velocity": 229.09,
@@ -4486,12 +3400,6 @@
         "origin_country": "Ireland",
         "velocity": 128.01,
         "altitude": 2903.22
-    },
-    {
-        "callsign": "N/A",
-        "origin_country": "Malta",
-        "velocity": 9.77,
-        "altitude": 0.0
     },
     {
         "callsign": "RYR37HR",
@@ -4560,12 +3468,6 @@
         "altitude": 12192.0
     },
     {
-        "callsign": "FBU91S",
-        "origin_country": "France",
-        "velocity": 209.98,
-        "altitude": 7909.56
-    },
-    {
         "callsign": "VKG567",
         "origin_country": "Denmark",
         "velocity": 280.78,
@@ -4608,12 +3510,6 @@
         "altitude": 640.08
     },
     {
-        "callsign": "AFR1453",
-        "origin_country": "France",
-        "velocity": 90.32,
-        "altitude": 922.02
-    },
-    {
         "callsign": "RYR99LX",
         "origin_country": "Malta",
         "velocity": 217.0,
@@ -4624,30 +3520,6 @@
         "origin_country": "Malta",
         "velocity": 233.98,
         "altitude": 11277.6
-    },
-    {
-        "callsign": "AFR1703",
-        "origin_country": "France",
-        "velocity": 229.17,
-        "altitude": 10363.2
-    },
-    {
-        "callsign": "RYR7D",
-        "origin_country": "Malta",
-        "velocity": 125.05,
-        "altitude": 2979.42
-    },
-    {
-        "callsign": "AFR84RP",
-        "origin_country": "France",
-        "velocity": 148.61,
-        "altitude": 4930.14
-    },
-    {
-        "callsign": "ABR5YS",
-        "origin_country": "Ireland",
-        "velocity": 105.35,
-        "altitude": 1005.84
     },
     {
         "callsign": "ASL14G",
@@ -4692,18 +3564,6 @@
         "altitude": 10972.8
     },
     {
-        "callsign": "RYR9PJ",
-        "origin_country": "Malta",
-        "velocity": 220.69,
-        "altitude": 11277.6
-    },
-    {
-        "callsign": "EZY37HW",
-        "origin_country": "United Kingdom",
-        "velocity": 212.2,
-        "altitude": 11887.2
-    },
-    {
         "callsign": "RYR83TK",
         "origin_country": "Malta",
         "velocity": 230.26,
@@ -4714,12 +3574,6 @@
         "origin_country": "Malta",
         "velocity": 246.45,
         "altitude": 11277.6
-    },
-    {
-        "callsign": "AEA32SL",
-        "origin_country": "Spain",
-        "velocity": 76.41,
-        "altitude": 45.72
     },
     {
         "callsign": "RYR287J",
@@ -4800,22 +3654,10 @@
         "altitude": 0.0
     },
     {
-        "callsign": "EWG1W",
-        "origin_country": "Malta",
-        "velocity": 221.51,
-        "altitude": 11887.2
-    },
-    {
         "callsign": "WMT1MS",
         "origin_country": "Malta",
         "velocity": 180.42,
         "altitude": 7741.92
-    },
-    {
-        "callsign": "VLG4RG",
-        "origin_country": "Spain",
-        "velocity": 228.46,
-        "altitude": 10797.54
     },
     {
         "callsign": "HZCMJ",
@@ -4902,12 +3744,6 @@
         "altitude": 10660.38
     },
     {
-        "callsign": "ITY573",
-        "origin_country": "Ireland",
-        "velocity": 235.4,
-        "altitude": 11887.2
-    },
-    {
         "callsign": "ASL99K",
         "origin_country": "Bulgaria",
         "velocity": 68.54,
@@ -4944,22 +3780,10 @@
         "altitude": 1699.26
     },
     {
-        "callsign": "CAN21",
-        "origin_country": "Italy",
-        "velocity": 79.36,
-        "altitude": 1226.82
-    },
-    {
         "callsign": "CFG3NL",
         "origin_country": "Germany",
         "velocity": 113.17,
         "altitude": 2278.38
-    },
-    {
-        "callsign": "LA1",
-        "origin_country": "France",
-        "velocity": 15.43,
-        "altitude": 0.0
     },
     {
         "callsign": "WMT4HK",
@@ -4980,34 +3804,10 @@
         "altitude": 1287.78
     },
     {
-        "callsign": "WZZ1TY",
-        "origin_country": "Malta",
-        "velocity": 135.81,
-        "altitude": 2667.0
-    },
-    {
         "callsign": "EDW894T",
         "origin_country": "Switzerland",
         "velocity": 233.9,
         "altitude": 10668.0
-    },
-    {
-        "callsign": "N302JG",
-        "origin_country": "United States",
-        "velocity": 132.89,
-        "altitude": 5539.74
-    },
-    {
-        "callsign": "GLEOS",
-        "origin_country": "United Kingdom",
-        "velocity": 46.3,
-        "altitude": 1188.72
-    },
-    {
-        "callsign": "AFR7525",
-        "origin_country": "France",
-        "velocity": 237.16,
-        "altitude": 6339.84
     },
     {
         "callsign": "RYR65ER",
@@ -5020,12 +3820,6 @@
         "origin_country": "France",
         "velocity": 144.88,
         "altitude": 4213.86
-    },
-    {
-        "callsign": "AFR49CZ",
-        "origin_country": "France",
-        "velocity": 246.98,
-        "altitude": 8519.16
     },
     {
         "callsign": "RYR2925",
@@ -5052,34 +3846,16 @@
         "altitude": 8153.4
     },
     {
-        "callsign": "SWR438A",
-        "origin_country": "Switzerland",
-        "velocity": 241.41,
-        "altitude": 9448.8
-    },
-    {
         "callsign": "EXS36PN",
         "origin_country": "United Kingdom",
         "velocity": 219.78,
         "altitude": 11582.4
     },
     {
-        "callsign": "EWG8DR",
-        "origin_country": "Malta",
-        "velocity": 229.38,
-        "altitude": 11879.58
-    },
-    {
         "callsign": "OCN7YP",
         "origin_country": "Germany",
         "velocity": 233.1,
         "altitude": 10972.8
-    },
-    {
-        "callsign": "DLH21X",
-        "origin_country": "Germany",
-        "velocity": 238.05,
-        "altitude": 7612.38
     },
     {
         "callsign": "VLG43KA",
@@ -5106,12 +3882,6 @@
         "altitude": 6316.98
     },
     {
-        "callsign": "DLH8RV",
-        "origin_country": "Germany",
-        "velocity": 240.9,
-        "altitude": 9616.44
-    },
-    {
         "callsign": "OCN5Q",
         "origin_country": "Germany",
         "velocity": 108.87,
@@ -5130,12 +3900,6 @@
         "altitude": 1059.18
     },
     {
-        "callsign": "FGCRU",
-        "origin_country": "France",
-        "velocity": 54.06,
-        "altitude": 304.8
-    },
-    {
         "callsign": "ANE52RB",
         "origin_country": "Australia",
         "velocity": 235.57,
@@ -5146,30 +3910,6 @@
         "origin_country": "Switzerland",
         "velocity": 186.69,
         "altitude": 5151.12
-    },
-    {
-        "callsign": "SWR461V",
-        "origin_country": "Switzerland",
-        "velocity": 216.45,
-        "altitude": 7810.5
-    },
-    {
-        "callsign": "SWR2EZ",
-        "origin_country": "Switzerland",
-        "velocity": 211.62,
-        "altitude": 6705.6
-    },
-    {
-        "callsign": "SWR",
-        "origin_country": "Switzerland",
-        "velocity": 0.0,
-        "altitude": 0.0
-    },
-    {
-        "callsign": "SWR2HE",
-        "origin_country": "Switzerland",
-        "velocity": 150.85,
-        "altitude": 4480.56
     },
     {
         "callsign": "AFR1064",
@@ -5184,15 +3924,5247 @@
         "altitude": 1798.32
     },
     {
-        "callsign": "AFR26GU",
-        "origin_country": "France",
-        "velocity": 216.03,
-        "altitude": 10972.8
-    },
-    {
         "callsign": "EAI61L",
         "origin_country": "Ireland",
         "velocity": 79.71,
         "altitude": 5181.6
+    },
+    {
+        "callsign": "TVF87TP",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "TVF27QD",
+        "origin_country": "France",
+        "velocity": 215.46,
+        "altitude": 11132.82
+    },
+    {
+        "callsign": "TVF179X",
+        "origin_country": "France",
+        "velocity": 242.97,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "TVF89FS",
+        "origin_country": "France",
+        "velocity": 2.31,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "TVF26YD",
+        "origin_country": "France",
+        "velocity": 239.71,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "TVF96RJ",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EZY41HL",
+        "origin_country": "United Kingdom",
+        "velocity": 223.61,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "TVF64JU",
+        "origin_country": "France",
+        "velocity": 241.51,
+        "altitude": 8839.2
+    },
+    {
+        "callsign": "TVF21TN",
+        "origin_country": "France",
+        "velocity": 243.19,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "TVF63EC",
+        "origin_country": "France",
+        "velocity": 210.38,
+        "altitude": 6073.14
+    },
+    {
+        "callsign": "NSZ3YL",
+        "origin_country": "Sweden",
+        "velocity": 228.49,
+        "altitude": 9067.8
+    },
+    {
+        "callsign": "MBU7AE",
+        "origin_country": "Estonia",
+        "velocity": 249.38,
+        "altitude": 10965.18
+    },
+    {
+        "callsign": "VOE66SP",
+        "origin_country": "Spain",
+        "velocity": 5.4,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EJU821K",
+        "origin_country": "Austria",
+        "velocity": 243.44,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "EWG19EW",
+        "origin_country": "Germany",
+        "velocity": 211.95,
+        "altitude": 8229.6
+    },
+    {
+        "callsign": "EWG1SP",
+        "origin_country": "Germany",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "DETOU",
+        "origin_country": "Germany",
+        "velocity": 42.7,
+        "altitude": 426.72
+    },
+    {
+        "callsign": "AEE4CA",
+        "origin_country": "Greece",
+        "velocity": 200.62,
+        "altitude": 7947.66
+    },
+    {
+        "callsign": "DMMYD",
+        "origin_country": "Germany",
+        "velocity": 48.29,
+        "altitude": 1402.08
+    },
+    {
+        "callsign": "EJU187A",
+        "origin_country": "Austria",
+        "velocity": 162.78,
+        "altitude": 3695.7
+    },
+    {
+        "callsign": "FHKLK",
+        "origin_country": "France",
+        "velocity": 37.09,
+        "altitude": 60.96
+    },
+    {
+        "callsign": "NSZ9WP",
+        "origin_country": "Sweden",
+        "velocity": 226.49,
+        "altitude": 12496.8
+    },
+    {
+        "callsign": "IBS1863",
+        "origin_country": "Spain",
+        "velocity": 219.15,
+        "altitude": 9144.0
+    },
+    {
+        "callsign": "TFL6VY",
+        "origin_country": "Bulgaria",
+        "velocity": 227.15,
+        "altitude": 11269.98
+    },
+    {
+        "callsign": "EJU43QE",
+        "origin_country": "Austria",
+        "velocity": 235.31,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "EJU94UE",
+        "origin_country": "Austria",
+        "velocity": 232.4,
+        "altitude": 9860.28
+    },
+    {
+        "callsign": "EJU4747",
+        "origin_country": "Austria",
+        "velocity": 230.47,
+        "altitude": 11269.98
+    },
+    {
+        "callsign": "MZY047D",
+        "origin_country": "France",
+        "velocity": 68.51,
+        "altitude": 1905.0
+    },
+    {
+        "callsign": "GPX2MI",
+        "origin_country": "Bulgaria",
+        "velocity": 0.06,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "WMT7CF",
+        "origin_country": "Hungary",
+        "velocity": 132.24,
+        "altitude": 2857.5
+    },
+    {
+        "callsign": "EVE745",
+        "origin_country": "Spain",
+        "velocity": 185.73,
+        "altitude": 4594.86
+    },
+    {
+        "callsign": "EJU48JD",
+        "origin_country": "Austria",
+        "velocity": 227.76,
+        "altitude": 10050.78
+    },
+    {
+        "callsign": "EJU75NR",
+        "origin_country": "Austria",
+        "velocity": 236.92,
+        "altitude": 9456.42
+    },
+    {
+        "callsign": "FGIEC",
+        "origin_country": "France",
+        "velocity": 43.41,
+        "altitude": 1882.14
+    },
+    {
+        "callsign": "JAF5GJ",
+        "origin_country": "Bulgaria",
+        "velocity": 241.12,
+        "altitude": 8892.54
+    },
+    {
+        "callsign": "VLG356T",
+        "origin_country": "Spain",
+        "velocity": 223.71,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "WZZ2705",
+        "origin_country": "Hungary",
+        "velocity": 229.74,
+        "altitude": 10660.38
+    },
+    {
+        "callsign": "WUK2JE",
+        "origin_country": "United Kingdom",
+        "velocity": 231.77,
+        "altitude": 10965.18
+    },
+    {
+        "callsign": "AUA217N",
+        "origin_country": "Austria",
+        "velocity": 142.05,
+        "altitude": 2026.92
+    },
+    {
+        "callsign": "NOZ1846",
+        "origin_country": "Norway",
+        "velocity": 211.41,
+        "altitude": 12496.8
+    },
+    {
+        "callsign": "VOE4WC",
+        "origin_country": "Spain",
+        "velocity": 190.28,
+        "altitude": 3108.96
+    },
+    {
+        "callsign": "EWG9HE",
+        "origin_country": "Germany",
+        "velocity": 116.32,
+        "altitude": 1150.62
+    },
+    {
+        "callsign": "AIC117",
+        "origin_country": "India",
+        "velocity": 230.48,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "EWG7Q",
+        "origin_country": "Germany",
+        "velocity": 243.18,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "VLG64SM",
+        "origin_country": "Spain",
+        "velocity": 219.16,
+        "altitude": 8839.2
+    },
+    {
+        "callsign": "NSZ4FU",
+        "origin_country": "Sweden",
+        "velocity": 244.24,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "DMUEM",
+        "origin_country": "Germany",
+        "velocity": 41.07,
+        "altitude": 937.26
+    },
+    {
+        "callsign": "NSZ3630",
+        "origin_country": "Sweden",
+        "velocity": 209.5,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "EJU49KY",
+        "origin_country": "Austria",
+        "velocity": 225.38,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "WZZ44",
+        "origin_country": "Hungary",
+        "velocity": 200.59,
+        "altitude": 10347.96
+    },
+    {
+        "callsign": "FGSCM",
+        "origin_country": "France",
+        "velocity": 53.31,
+        "altitude": 160.02
+    },
+    {
+        "callsign": "EJU59CE",
+        "origin_country": "Austria",
+        "velocity": 228.5,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "NSZ59T",
+        "origin_country": "Sweden",
+        "velocity": 137.26,
+        "altitude": 4267.2
+    },
+    {
+        "callsign": "AIC2015",
+        "origin_country": "India",
+        "velocity": 244.9,
+        "altitude": 12192.0
+    },
+    {
+        "callsign": "EJU68HG",
+        "origin_country": "Austria",
+        "velocity": 202.75,
+        "altitude": 4724.4
+    },
+    {
+        "callsign": "GPX600",
+        "origin_country": "Bulgaria",
+        "velocity": 112.83,
+        "altitude": 1805.94
+    },
+    {
+        "callsign": "VLG9LA",
+        "origin_country": "Spain",
+        "velocity": 227.07,
+        "altitude": 8122.92
+    },
+    {
+        "callsign": "ROJ004",
+        "origin_country": "United Arab Emirates",
+        "velocity": 226.66,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "EJU9910",
+        "origin_country": "Austria",
+        "velocity": 215.0,
+        "altitude": 10325.1
+    },
+    {
+        "callsign": "EJU14BV",
+        "origin_country": "Austria",
+        "velocity": 238.43,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "EJU5407",
+        "origin_country": "Austria",
+        "velocity": 175.65,
+        "altitude": 7490.46
+    },
+    {
+        "callsign": "DMMTJ",
+        "origin_country": "Germany",
+        "velocity": 48.37,
+        "altitude": 929.64
+    },
+    {
+        "callsign": "ELY325",
+        "origin_country": "Israel",
+        "velocity": 234.05,
+        "altitude": 12192.0
+    },
+    {
+        "callsign": "ELY313",
+        "origin_country": "Israel",
+        "velocity": 209.31,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "AEA51TV",
+        "origin_country": "Spain",
+        "velocity": 213.38,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EJU65XF",
+        "origin_country": "Austria",
+        "velocity": 89.59,
+        "altitude": 876.3
+    },
+    {
+        "callsign": "EJU95HP",
+        "origin_country": "Austria",
+        "velocity": 223.3,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "AUA404",
+        "origin_country": "Austria",
+        "velocity": 242.73,
+        "altitude": 10203.18
+    },
+    {
+        "callsign": "FGRIP",
+        "origin_country": "France",
+        "velocity": 35.87,
+        "altitude": 30.48
+    },
+    {
+        "callsign": "EZY34JP",
+        "origin_country": "United Kingdom",
+        "velocity": 237.85,
+        "altitude": 10698.48
+    },
+    {
+        "callsign": "EZY48VN",
+        "origin_country": "United Kingdom",
+        "velocity": 260.02,
+        "altitude": 11902.44
+    },
+    {
+        "callsign": "MEA224",
+        "origin_country": "San Marino",
+        "velocity": 123.2,
+        "altitude": 1691.64
+    },
+    {
+        "callsign": "JME633C",
+        "origin_country": "Portugal",
+        "velocity": 233.34,
+        "altitude": 12496.8
+    },
+    {
+        "callsign": "WZZ3ZM",
+        "origin_country": "Hungary",
+        "velocity": 231.99,
+        "altitude": 7917.18
+    },
+    {
+        "callsign": "WZZ7ZW",
+        "origin_country": "Hungary",
+        "velocity": 231.9,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "WZZ4AG",
+        "origin_country": "Hungary",
+        "velocity": 92.6,
+        "altitude": 922.02
+    },
+    {
+        "callsign": "UAE7V",
+        "origin_country": "United Arab Emirates",
+        "velocity": 96.09,
+        "altitude": 1150.62
+    },
+    {
+        "callsign": "CCM96LD",
+        "origin_country": "France",
+        "velocity": 151.06,
+        "altitude": 2788.92
+    },
+    {
+        "callsign": "CCM10TY",
+        "origin_country": "France",
+        "velocity": 237.31,
+        "altitude": 10370.82
+    },
+    {
+        "callsign": "LZB407",
+        "origin_country": "Bulgaria",
+        "velocity": 139.3,
+        "altitude": 2301.24
+    },
+    {
+        "callsign": "EJU7460",
+        "origin_country": "Austria",
+        "velocity": 219.04,
+        "altitude": 9685.02
+    },
+    {
+        "callsign": "AUA7K",
+        "origin_country": "Austria",
+        "velocity": 217.22,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "EJU15ML",
+        "origin_country": "Austria",
+        "velocity": 223.21,
+        "altitude": 11574.78
+    },
+    {
+        "callsign": "NOZ64W",
+        "origin_country": "Norway",
+        "velocity": 212.89,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "GPX4113",
+        "origin_country": "Bulgaria",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "CCM37JW",
+        "origin_country": "France",
+        "velocity": 131.18,
+        "altitude": 4869.18
+    },
+    {
+        "callsign": "DUKE58",
+        "origin_country": "United States",
+        "velocity": 184.25,
+        "altitude": 7924.8
+    },
+    {
+        "callsign": "CCM21AW",
+        "origin_country": "France",
+        "velocity": 1.03,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "WZZ1TY",
+        "origin_country": "Hungary",
+        "velocity": 116.74,
+        "altitude": 1005.84
+    },
+    {
+        "callsign": "WZZ1919",
+        "origin_country": "Hungary",
+        "velocity": 214.55,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "EJU79UM",
+        "origin_country": "Austria",
+        "velocity": 5.4,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EJU68FK",
+        "origin_country": "Austria",
+        "velocity": 7.72,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "DAH1032",
+        "origin_country": "Bulgaria",
+        "velocity": 67.67,
+        "altitude": 327.66
+    },
+    {
+        "callsign": "ITY358",
+        "origin_country": "Italy",
+        "velocity": 187.15,
+        "altitude": 6385.56
+    },
+    {
+        "callsign": "EJU53KC",
+        "origin_country": "Austria",
+        "velocity": 247.0,
+        "altitude": 10980.42
+    },
+    {
+        "callsign": "EJU56YT",
+        "origin_country": "Austria",
+        "velocity": 220.26,
+        "altitude": 9494.52
+    },
+    {
+        "callsign": "VOE92NN",
+        "origin_country": "Spain",
+        "velocity": 6.17,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "ENT5JM",
+        "origin_country": "Poland",
+        "velocity": 215.33,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "ELY011",
+        "origin_country": "Israel",
+        "velocity": 246.56,
+        "altitude": 10965.18
+    },
+    {
+        "callsign": "VLG7SN",
+        "origin_country": "Spain",
+        "velocity": 245.37,
+        "altitude": 10355.58
+    },
+    {
+        "callsign": "TVF247A",
+        "origin_country": "France",
+        "velocity": 167.73,
+        "altitude": 3383.28
+    },
+    {
+        "callsign": "TVF539X",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "VLG88FU",
+        "origin_country": "Spain",
+        "velocity": 236.9,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "THY3ZM",
+        "origin_country": "Turkey",
+        "velocity": 6.17,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "MAC115B",
+        "origin_country": "Morocco",
+        "velocity": 236.21,
+        "altitude": 10355.58
+    },
+    {
+        "callsign": "CFE316",
+        "origin_country": "United Kingdom",
+        "velocity": 228.81,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "CFE98MN",
+        "origin_country": "United Kingdom",
+        "velocity": 213.96,
+        "altitude": 10370.82
+    },
+    {
+        "callsign": "RAM724A",
+        "origin_country": "Morocco",
+        "velocity": 71.01,
+        "altitude": 243.84
+    },
+    {
+        "callsign": "BEL1YL",
+        "origin_country": "Belgium",
+        "velocity": 100.48,
+        "altitude": 1242.06
+    },
+    {
+        "callsign": "BEL2ZH",
+        "origin_country": "Belgium",
+        "velocity": 12.35,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "THY3FW",
+        "origin_country": "Turkey",
+        "velocity": 252.75,
+        "altitude": 9982.2
+    },
+    {
+        "callsign": "THY6NU",
+        "origin_country": "Turkey",
+        "velocity": 244.31,
+        "altitude": 10500.36
+    },
+    {
+        "callsign": "GBMGC",
+        "origin_country": "United Kingdom",
+        "velocity": 41.92,
+        "altitude": 640.08
+    },
+    {
+        "callsign": "BEL74C",
+        "origin_country": "Belgium",
+        "velocity": 0.06,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "BEL5AL",
+        "origin_country": "Belgium",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "RAM672S",
+        "origin_country": "Morocco",
+        "velocity": 255.35,
+        "altitude": 9753.6
+    },
+    {
+        "callsign": "RAM771T",
+        "origin_country": "Morocco",
+        "velocity": 4.89,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AIC143",
+        "origin_country": "India",
+        "velocity": 73.78,
+        "altitude": 45.72
+    },
+    {
+        "callsign": "VLG3XD",
+        "origin_country": "Spain",
+        "velocity": 241.06,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "JME680C",
+        "origin_country": "Portugal",
+        "velocity": 229.37,
+        "altitude": 9753.6
+    },
+    {
+        "callsign": "DIPVD",
+        "origin_country": "Germany",
+        "velocity": 211.39,
+        "altitude": 12192.0
+    },
+    {
+        "callsign": "BEL4GV",
+        "origin_country": "Belgium",
+        "velocity": 222.14,
+        "altitude": 10660.38
+    },
+    {
+        "callsign": "BEL3SG",
+        "origin_country": "Belgium",
+        "velocity": 193.55,
+        "altitude": 8610.6
+    },
+    {
+        "callsign": "BEL7AM",
+        "origin_country": "Belgium",
+        "velocity": 133.53,
+        "altitude": 1501.14
+    },
+    {
+        "callsign": "BEL3CQ",
+        "origin_country": "Belgium",
+        "velocity": 93.57,
+        "altitude": 464.82
+    },
+    {
+        "callsign": "MAC101F",
+        "origin_country": "Morocco",
+        "velocity": 158.52,
+        "altitude": 4084.32
+    },
+    {
+        "callsign": "RAM789H",
+        "origin_country": "Morocco",
+        "velocity": 225.75,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "BEL7TA",
+        "origin_country": "Belgium",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "BEL1BT",
+        "origin_country": "Belgium",
+        "velocity": 222.61,
+        "altitude": 10020.3
+    },
+    {
+        "callsign": "BEL8MN",
+        "origin_country": "Belgium",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "RAM740X",
+        "origin_country": "Morocco",
+        "velocity": 243.51,
+        "altitude": 11269.98
+    },
+    {
+        "callsign": "VOE56DL",
+        "origin_country": "Spain",
+        "velocity": 221.97,
+        "altitude": 8610.6
+    },
+    {
+        "callsign": "THY5FK",
+        "origin_country": "Turkey",
+        "velocity": 245.65,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "THY6CA",
+        "origin_country": "Turkey",
+        "velocity": 243.51,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "THY3HN",
+        "origin_country": "Turkey",
+        "velocity": 241.2,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "AIC71M",
+        "origin_country": "India",
+        "velocity": 227.54,
+        "altitude": 12184.38
+    },
+    {
+        "callsign": "AIC137",
+        "origin_country": "India",
+        "velocity": 3.6,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "THY3VD",
+        "origin_country": "Turkey",
+        "velocity": 244.99,
+        "altitude": 10050.78
+    },
+    {
+        "callsign": "ENT5DE",
+        "origin_country": "Poland",
+        "velocity": 254.61,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "EXS93WN",
+        "origin_country": "United Kingdom",
+        "velocity": 216.98,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "VLG75ME",
+        "origin_country": "Spain",
+        "velocity": 221.04,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "ANE1102",
+        "origin_country": "Spain",
+        "velocity": 183.17,
+        "altitude": 3573.78
+    },
+    {
+        "callsign": "VOE70ZZ",
+        "origin_country": "Spain",
+        "velocity": 195.65,
+        "altitude": 6728.46
+    },
+    {
+        "callsign": "THY6040",
+        "origin_country": "Turkey",
+        "velocity": 100.74,
+        "altitude": 1112.52
+    },
+    {
+        "callsign": "THY7",
+        "origin_country": "Turkey",
+        "velocity": 229.58,
+        "altitude": 9753.6
+    },
+    {
+        "callsign": "RAM803L",
+        "origin_country": "Morocco",
+        "velocity": 222.24,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "RAM750P",
+        "origin_country": "Morocco",
+        "velocity": 237.65,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "HBLZC",
+        "origin_country": "Switzerland",
+        "velocity": 87.53,
+        "altitude": 6987.54
+    },
+    {
+        "callsign": "VLG6CC",
+        "origin_country": "Spain",
+        "velocity": 238.01,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "CHX53",
+        "origin_country": "Germany",
+        "velocity": 40.21,
+        "altitude": 106.68
+    },
+    {
+        "callsign": "UAE34E",
+        "origin_country": "United Arab Emirates",
+        "velocity": 227.57,
+        "altitude": 9753.6
+    },
+    {
+        "callsign": "RAM851W",
+        "origin_country": "Morocco",
+        "velocity": 214.49,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "FSF483K",
+        "origin_country": "Finland",
+        "velocity": 138.08,
+        "altitude": 7620.0
+    },
+    {
+        "callsign": "FBSHQ",
+        "origin_country": "France",
+        "velocity": 81.72,
+        "altitude": 1859.28
+    },
+    {
+        "callsign": "LXJ662",
+        "origin_country": "United States",
+        "velocity": 242.28,
+        "altitude": 13106.4
+    },
+    {
+        "callsign": "DMLED",
+        "origin_country": "Germany",
+        "velocity": 79.41,
+        "altitude": 2049.78
+    },
+    {
+        "callsign": "PPLEG",
+        "origin_country": "Brazil",
+        "velocity": 222.5,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "AFR358P",
+        "origin_country": "France",
+        "velocity": 239.26,
+        "altitude": 9753.6
+    },
+    {
+        "callsign": "VLG6942",
+        "origin_country": "Spain",
+        "velocity": 222.64,
+        "altitude": 11269.98
+    },
+    {
+        "callsign": "CHX75",
+        "origin_country": "Germany",
+        "velocity": 4.24,
+        "altitude": 38.1
+    },
+    {
+        "callsign": "VLG16GL",
+        "origin_country": "Spain",
+        "velocity": 244.81,
+        "altitude": 9692.64
+    },
+    {
+        "callsign": "TAP438T",
+        "origin_country": "Spain",
+        "velocity": 240.29,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "DERAI",
+        "origin_country": "Germany",
+        "velocity": 38.28,
+        "altitude": 228.6
+    },
+    {
+        "callsign": "AIA6412",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "VLG6208",
+        "origin_country": "Spain",
+        "velocity": 152.25,
+        "altitude": 3870.96
+    },
+    {
+        "callsign": "EZY31GT",
+        "origin_country": "United Kingdom",
+        "velocity": 223.08,
+        "altitude": 11879.58
+    },
+    {
+        "callsign": "EZY83MU",
+        "origin_country": "United Kingdom",
+        "velocity": 230.42,
+        "altitude": 11574.78
+    },
+    {
+        "callsign": "DMFDS",
+        "origin_country": "Germany",
+        "velocity": 56.44,
+        "altitude": 1051.56
+    },
+    {
+        "callsign": "VLG23BJ",
+        "origin_country": "Spain",
+        "velocity": 247.75,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "VLG202P",
+        "origin_country": "Spain",
+        "velocity": 240.61,
+        "altitude": 9578.34
+    },
+    {
+        "callsign": "DAH1012",
+        "origin_country": "France",
+        "velocity": 240.33,
+        "altitude": 7315.2
+    },
+    {
+        "callsign": "TRA47M",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 216.07,
+        "altitude": 9448.8
+    },
+    {
+        "callsign": "FIN8TA",
+        "origin_country": "Finland",
+        "velocity": 6.43,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "SAMU06",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "SAMU13",
+        "origin_country": "France",
+        "velocity": 63.69,
+        "altitude": 579.12
+    },
+    {
+        "callsign": "TSC261",
+        "origin_country": "Canada",
+        "velocity": 126.79,
+        "altitude": 1333.5
+    },
+    {
+        "callsign": "DLH2HU",
+        "origin_country": "Italy",
+        "velocity": 238.34,
+        "altitude": 7536.18
+    },
+    {
+        "callsign": "VLG615Q",
+        "origin_country": "Spain",
+        "velocity": 125.64,
+        "altitude": 3276.6
+    },
+    {
+        "callsign": "DLH279",
+        "origin_country": "Italy",
+        "velocity": 205.63,
+        "altitude": 7459.98
+    },
+    {
+        "callsign": "VLG2MX",
+        "origin_country": "Spain",
+        "velocity": 230.75,
+        "altitude": 9898.38
+    },
+    {
+        "callsign": "FIN1LP",
+        "origin_country": "Finland",
+        "velocity": 252.2,
+        "altitude": 8237.22
+    },
+    {
+        "callsign": "BEL7JV",
+        "origin_country": "Belgium",
+        "velocity": 231.45,
+        "altitude": 8183.88
+    },
+    {
+        "callsign": "NJE260L",
+        "origin_country": "Portugal",
+        "velocity": 225.44,
+        "altitude": 9585.96
+    },
+    {
+        "callsign": "BAW505",
+        "origin_country": "United Kingdom",
+        "velocity": 201.53,
+        "altitude": 10241.28
+    },
+    {
+        "callsign": "ABY258",
+        "origin_country": "United Arab Emirates",
+        "velocity": 219.71,
+        "altitude": 11597.64
+    },
+    {
+        "callsign": "EZY18AP",
+        "origin_country": "United Kingdom",
+        "velocity": 259.92,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "FPO162",
+        "origin_country": "France",
+        "velocity": 239.87,
+        "altitude": 12192.0
+    },
+    {
+        "callsign": "UAE2MJ",
+        "origin_country": "United Arab Emirates",
+        "velocity": 124.3,
+        "altitude": 2606.04
+    },
+    {
+        "callsign": "EWG34EM",
+        "origin_country": "Germany",
+        "velocity": 84.8,
+        "altitude": 480.06
+    },
+    {
+        "callsign": "AIRESC2",
+        "origin_country": "Luxembourg",
+        "velocity": 2.57,
+        "altitude": 434.34
+    },
+    {
+        "callsign": "AUR10A",
+        "origin_country": "United Kingdom",
+        "velocity": 143.9,
+        "altitude": 3962.4
+    },
+    {
+        "callsign": "LRQ348H",
+        "origin_country": "Luxembourg",
+        "velocity": 231.32,
+        "altitude": 5486.4
+    },
+    {
+        "callsign": "FIN8JD",
+        "origin_country": "Finland",
+        "velocity": 243.7,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "FIN7FG",
+        "origin_country": "Finland",
+        "velocity": 253.57,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "CFE11L",
+        "origin_country": "United Kingdom",
+        "velocity": 168.22,
+        "altitude": 5402.58
+    },
+    {
+        "callsign": "EZY38XG",
+        "origin_country": "United Kingdom",
+        "velocity": 212.85,
+        "altitude": 10370.82
+    },
+    {
+        "callsign": "EZY25BM",
+        "origin_country": "United Kingdom",
+        "velocity": 214.68,
+        "altitude": 11269.98
+    },
+    {
+        "callsign": "AIB19LR",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "ITI118",
+        "origin_country": "Spain",
+        "velocity": 226.26,
+        "altitude": 9753.6
+    },
+    {
+        "callsign": "FGVAD",
+        "origin_country": "France",
+        "velocity": 62.28,
+        "altitude": 731.52
+    },
+    {
+        "callsign": "HLE70",
+        "origin_country": "United Kingdom",
+        "velocity": 57.21,
+        "altitude": 304.8
+    },
+    {
+        "callsign": "ANE11NY",
+        "origin_country": "Spain",
+        "velocity": 217.61,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "BAW515",
+        "origin_country": "United Kingdom",
+        "velocity": 232.83,
+        "altitude": 11346.18
+    },
+    {
+        "callsign": "RAM664Y",
+        "origin_country": "Morocco",
+        "velocity": 244.79,
+        "altitude": 8534.4
+    },
+    {
+        "callsign": "RAM953Q",
+        "origin_country": "Morocco",
+        "velocity": 227.37,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "TOM7YN",
+        "origin_country": "United Kingdom",
+        "velocity": 235.55,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "TOM8KX",
+        "origin_country": "United Kingdom",
+        "velocity": 230.35,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EXS2YU",
+        "origin_country": "United Kingdom",
+        "velocity": 231.82,
+        "altitude": 11269.98
+    },
+    {
+        "callsign": "VLG4RG",
+        "origin_country": "Spain",
+        "velocity": 238.32,
+        "altitude": 9052.56
+    },
+    {
+        "callsign": "EZY8307",
+        "origin_country": "United Kingdom",
+        "velocity": 205.76,
+        "altitude": 6355.08
+    },
+    {
+        "callsign": "EZY81TN",
+        "origin_country": "United Kingdom",
+        "velocity": 219.3,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "LGL8245",
+        "origin_country": "Luxembourg",
+        "velocity": 147.75,
+        "altitude": 6339.84
+    },
+    {
+        "callsign": "LGL9737",
+        "origin_country": "Luxembourg",
+        "velocity": 155.24,
+        "altitude": 4968.24
+    },
+    {
+        "callsign": "RAM833B",
+        "origin_country": "Morocco",
+        "velocity": 212.8,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "RAM811D",
+        "origin_country": "Morocco",
+        "velocity": 233.77,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "EVA067",
+        "origin_country": "Taiwan",
+        "velocity": 199.29,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "FJDMJ",
+        "origin_country": "France",
+        "velocity": 70.14,
+        "altitude": 1943.1
+    },
+    {
+        "callsign": "RYR8586",
+        "origin_country": "Ireland",
+        "velocity": 169.26,
+        "altitude": 3604.26
+    },
+    {
+        "callsign": "TVS4FH",
+        "origin_country": "Czech Republic",
+        "velocity": 249.07,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "ETH739",
+        "origin_country": "Ethiopia",
+        "velocity": 121.17,
+        "altitude": 1493.52
+    },
+    {
+        "callsign": "BAW168",
+        "origin_country": "United Kingdom",
+        "velocity": 124.93,
+        "altitude": 2125.98
+    },
+    {
+        "callsign": "KLM1938",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 75.34,
+        "altitude": 617.22
+    },
+    {
+        "callsign": "RYR12SK",
+        "origin_country": "Ireland",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "PTN451E",
+        "origin_country": "Germany",
+        "velocity": 66.09,
+        "altitude": 403.86
+    },
+    {
+        "callsign": "BIRD395",
+        "origin_country": "Belgium",
+        "velocity": 2.83,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "BEL3FJ",
+        "origin_country": "Latvia",
+        "velocity": 144.52,
+        "altitude": 3169.92
+    },
+    {
+        "callsign": "BTI6C4",
+        "origin_country": "Latvia",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "NOZ6LK",
+        "origin_country": "Norway",
+        "velocity": 213.69,
+        "altitude": 12496.8
+    },
+    {
+        "callsign": "TOM8CN",
+        "origin_country": "United Kingdom",
+        "velocity": 252.0,
+        "altitude": 10957.56
+    },
+    {
+        "callsign": "AFR963",
+        "origin_country": "France",
+        "velocity": 246.32,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "RYR6VN",
+        "origin_country": "Ireland",
+        "velocity": 219.52,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR67YC",
+        "origin_country": "Ireland",
+        "velocity": 239.78,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "TVS52A",
+        "origin_country": "Czech Republic",
+        "velocity": 230.36,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "OKSRT",
+        "origin_country": "Czech Republic",
+        "velocity": 62.04,
+        "altitude": 525.78
+    },
+    {
+        "callsign": "FGSRK",
+        "origin_country": "France",
+        "velocity": 47.29,
+        "altitude": 640.08
+    },
+    {
+        "callsign": "FGAON",
+        "origin_country": "France",
+        "velocity": 69.27,
+        "altitude": 510.54
+    },
+    {
+        "callsign": "IBE0745",
+        "origin_country": "Spain",
+        "velocity": 253.35,
+        "altitude": 10370.82
+    },
+    {
+        "callsign": "GEC8160",
+        "origin_country": "Germany",
+        "velocity": 139.43,
+        "altitude": 2636.52
+    },
+    {
+        "callsign": "SWR1AM",
+        "origin_country": "Latvia",
+        "velocity": 97.06,
+        "altitude": 1363.98
+    },
+    {
+        "callsign": "THY6421",
+        "origin_country": "Turkey",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "JAF4YA",
+        "origin_country": "Belgium",
+        "velocity": 213.21,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "BTI3PR",
+        "origin_country": "Latvia",
+        "velocity": 120.62,
+        "altitude": 1790.7
+    },
+    {
+        "callsign": "EZY75FA",
+        "origin_country": "United Kingdom",
+        "velocity": 234.02,
+        "altitude": 11269.98
+    },
+    {
+        "callsign": "EZY26YM",
+        "origin_country": "United Kingdom",
+        "velocity": 211.16,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "EZY54PY",
+        "origin_country": "United Kingdom",
+        "velocity": 232.07,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "EWG2B",
+        "origin_country": "Czech Republic",
+        "velocity": 41.16,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AUA36ZE",
+        "origin_country": "Latvia",
+        "velocity": 261.38,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "BEL6HI",
+        "origin_country": "Latvia",
+        "velocity": 200.89,
+        "altitude": 7048.5
+    },
+    {
+        "callsign": "MOUET1",
+        "origin_country": "France",
+        "velocity": 1.29,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AIB03AU",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "TRA6091",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 214.99,
+        "altitude": 12489.18
+    },
+    {
+        "callsign": "TRA12B",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 244.24,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "TRA3P",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 240.6,
+        "altitude": 9532.62
+    },
+    {
+        "callsign": "NOZ6JS",
+        "origin_country": "Norway",
+        "velocity": 220.91,
+        "altitude": 12496.8
+    },
+    {
+        "callsign": "QTR8148",
+        "origin_country": "Qatar",
+        "velocity": 279.0,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "PTN47G",
+        "origin_country": "Germany",
+        "velocity": 73.7,
+        "altitude": 701.04
+    },
+    {
+        "callsign": "QTR52N",
+        "origin_country": "Qatar",
+        "velocity": 237.49,
+        "altitude": 10965.18
+    },
+    {
+        "callsign": "SWR2HE",
+        "origin_country": "Latvia",
+        "velocity": 122.99,
+        "altitude": 3619.5
+    },
+    {
+        "callsign": "BTI9YF",
+        "origin_country": "Latvia",
+        "velocity": 154.85,
+        "altitude": 2705.1
+    },
+    {
+        "callsign": "TVS49A",
+        "origin_country": "Czech Republic",
+        "velocity": 250.69,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "BEL4HU",
+        "origin_country": "Latvia",
+        "velocity": 5.4,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "ASL49U",
+        "origin_country": "Latvia",
+        "velocity": 210.66,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "THY90Q",
+        "origin_country": "Turkey",
+        "velocity": 12.35,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AFR1227",
+        "origin_country": "France",
+        "velocity": 213.26,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "RGA07",
+        "origin_country": "Switzerland",
+        "velocity": 66.53,
+        "altitude": 746.76
+    },
+    {
+        "callsign": "AFR99GT",
+        "origin_country": "France",
+        "velocity": 159.06,
+        "altitude": 3962.4
+    },
+    {
+        "callsign": "AFR65JZ",
+        "origin_country": "France",
+        "velocity": 229.48,
+        "altitude": 8016.24
+    },
+    {
+        "callsign": "RYR893",
+        "origin_country": "Ireland",
+        "velocity": 240.56,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR68MN",
+        "origin_country": "Ireland",
+        "velocity": 142.63,
+        "altitude": 1562.1
+    },
+    {
+        "callsign": "AFR1585",
+        "origin_country": "France",
+        "velocity": 213.09,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "EIN585",
+        "origin_country": "Ireland",
+        "velocity": 232.39,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "EIN4KL",
+        "origin_country": "Ireland",
+        "velocity": 249.54,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "AFR35CQ",
+        "origin_country": "France",
+        "velocity": 91.3,
+        "altitude": 960.12
+    },
+    {
+        "callsign": "RYR56BR",
+        "origin_country": "Ireland",
+        "velocity": 202.62,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "AP1",
+        "origin_country": "Germany",
+        "velocity": 5.66,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EFW4SS",
+        "origin_country": "United Kingdom",
+        "velocity": 234.87,
+        "altitude": 11285.22
+    },
+    {
+        "callsign": "NOZ9MY",
+        "origin_country": "Norway",
+        "velocity": 215.9,
+        "altitude": 12496.8
+    },
+    {
+        "callsign": "EWG6ND",
+        "origin_country": "Lithuania",
+        "velocity": 237.57,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "RGA01",
+        "origin_country": "Switzerland",
+        "velocity": 67.55,
+        "altitude": 990.6
+    },
+    {
+        "callsign": "EJU738J",
+        "origin_country": "Austria",
+        "velocity": 223.75,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "EWG6TF",
+        "origin_country": "Czech Republic",
+        "velocity": 244.21,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "AUA12L",
+        "origin_country": "Austria",
+        "velocity": 147.28,
+        "altitude": 3596.64
+    },
+    {
+        "callsign": "SAS69X",
+        "origin_country": "Denmark",
+        "velocity": 7.72,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "PGT1ET",
+        "origin_country": "Turkey",
+        "velocity": 178.6,
+        "altitude": 5318.76
+    },
+    {
+        "callsign": "VIGILI22",
+        "origin_country": "Italy",
+        "velocity": 20.06,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "VIGILI21",
+        "origin_country": "Italy",
+        "velocity": 21.09,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "UPS224",
+        "origin_country": "United States",
+        "velocity": 203.59,
+        "altitude": 4686.3
+    },
+    {
+        "callsign": "FHLEI",
+        "origin_country": "France",
+        "velocity": 33.55,
+        "altitude": 320.04
+    },
+    {
+        "callsign": "RJA112",
+        "origin_country": "Jordan",
+        "velocity": 259.21,
+        "altitude": 11879.58
+    },
+    {
+        "callsign": "AUA249Z",
+        "origin_country": "Austria",
+        "velocity": 166.74,
+        "altitude": 6065.52
+    },
+    {
+        "callsign": "EZY14UG",
+        "origin_country": "United Kingdom",
+        "velocity": 219.73,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "IBE05BR",
+        "origin_country": "Spain",
+        "velocity": 221.81,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "VLG2ZP",
+        "origin_country": "Spain",
+        "velocity": 154.53,
+        "altitude": 4800.6
+    },
+    {
+        "callsign": "RYR34DV",
+        "origin_country": "Ireland",
+        "velocity": 236.36,
+        "altitude": 10050.78
+    },
+    {
+        "callsign": "GBMIW",
+        "origin_country": "United Kingdom",
+        "velocity": 53.42,
+        "altitude": 967.74
+    },
+    {
+        "callsign": "DBT528",
+        "origin_country": "Portugal",
+        "velocity": 214.73,
+        "altitude": 12496.8
+    },
+    {
+        "callsign": "EIN58G",
+        "origin_country": "Ireland",
+        "velocity": 233.57,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR6TU",
+        "origin_country": "Ireland",
+        "velocity": 230.83,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EIN832",
+        "origin_country": "Ireland",
+        "velocity": 264.1,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EIN574",
+        "origin_country": "Ireland",
+        "velocity": 230.84,
+        "altitude": 11269.98
+    },
+    {
+        "callsign": "RYR77EU",
+        "origin_country": "Ireland",
+        "velocity": 238.25,
+        "altitude": 11285.22
+    },
+    {
+        "callsign": "RYR6QT",
+        "origin_country": "Ireland",
+        "velocity": 196.36,
+        "altitude": 3977.64
+    },
+    {
+        "callsign": "RYR2688",
+        "origin_country": "Ireland",
+        "velocity": 248.52,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR47AT",
+        "origin_country": "Ireland",
+        "velocity": 230.93,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR5SR",
+        "origin_country": "Ireland",
+        "velocity": 225.97,
+        "altitude": 9616.44
+    },
+    {
+        "callsign": "EZY71UK",
+        "origin_country": "United Kingdom",
+        "velocity": 213.49,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "AAR581",
+        "origin_country": "Republic of Korea",
+        "velocity": 105.93,
+        "altitude": 1089.66
+    },
+    {
+        "callsign": "EFW169K",
+        "origin_country": "United Kingdom",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "BAW2816",
+        "origin_country": "United Kingdom",
+        "velocity": 237.19,
+        "altitude": 10675.62
+    },
+    {
+        "callsign": "EXS8T",
+        "origin_country": "United Kingdom",
+        "velocity": 69.81,
+        "altitude": 198.12
+    },
+    {
+        "callsign": "TVF23WV",
+        "origin_country": "France",
+        "velocity": 150.89,
+        "altitude": 3017.52
+    },
+    {
+        "callsign": "TRA98A",
+        "origin_country": "France",
+        "velocity": 238.0,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "TVF77KX",
+        "origin_country": "France",
+        "velocity": 243.79,
+        "altitude": 8229.6
+    },
+    {
+        "callsign": "TVF39UC",
+        "origin_country": "France",
+        "velocity": 4.63,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "TVF8704",
+        "origin_country": "France",
+        "velocity": 233.9,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EZY607W",
+        "origin_country": "United Kingdom",
+        "velocity": 235.38,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EJU3961",
+        "origin_country": "Austria",
+        "velocity": 226.87,
+        "altitude": 9806.94
+    },
+    {
+        "callsign": "EJU82DY",
+        "origin_country": "Austria",
+        "velocity": 129.64,
+        "altitude": 4274.82
+    },
+    {
+        "callsign": "EJU84YJ",
+        "origin_country": "Austria",
+        "velocity": 176.57,
+        "altitude": 3985.26
+    },
+    {
+        "callsign": "EJU51WY",
+        "origin_country": "Austria",
+        "velocity": 245.95,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "FIN08PL",
+        "origin_country": "Spain",
+        "velocity": 228.69,
+        "altitude": 10660.38
+    },
+    {
+        "callsign": "AFR348F",
+        "origin_country": "France",
+        "velocity": 242.76,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "AFR199",
+        "origin_country": "France",
+        "velocity": 124.89,
+        "altitude": 1447.8
+    },
+    {
+        "callsign": "CFG9VA",
+        "origin_country": "Lithuania",
+        "velocity": 208.16,
+        "altitude": 10347.96
+    },
+    {
+        "callsign": "EWG3M",
+        "origin_country": "Czech Republic",
+        "velocity": 213.07,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "FIN01AD",
+        "origin_country": "Spain",
+        "velocity": 222.27,
+        "altitude": 10660.38
+    },
+    {
+        "callsign": "EZY23RD",
+        "origin_country": "United Kingdom",
+        "velocity": 244.16,
+        "altitude": 8770.62
+    },
+    {
+        "callsign": "DKSIO",
+        "origin_country": "Germany",
+        "velocity": 44.76,
+        "altitude": 899.16
+    },
+    {
+        "callsign": "EXS15JG",
+        "origin_country": "United Kingdom",
+        "velocity": 229.07,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "GCIIL",
+        "origin_country": "United Kingdom",
+        "velocity": 31.32,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "DEFTD",
+        "origin_country": "Germany",
+        "velocity": 46.14,
+        "altitude": 312.42
+    },
+    {
+        "callsign": "CCA958",
+        "origin_country": "China",
+        "velocity": 5.92,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "LAS1",
+        "origin_country": "Switzerland",
+        "velocity": 73.19,
+        "altitude": 1066.8
+    },
+    {
+        "callsign": "EXS91AU",
+        "origin_country": "United Kingdom",
+        "velocity": 226.16,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EZY26JP",
+        "origin_country": "United Kingdom",
+        "velocity": 231.07,
+        "altitude": 11186.16
+    },
+    {
+        "callsign": "EZY72FK",
+        "origin_country": "United Kingdom",
+        "velocity": 221.22,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "EXS98UT",
+        "origin_country": "United Kingdom",
+        "velocity": 229.53,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "EXS9KR",
+        "origin_country": "United Kingdom",
+        "velocity": 243.22,
+        "altitude": 11269.98
+    },
+    {
+        "callsign": "TOM3PE",
+        "origin_country": "United Kingdom",
+        "velocity": 242.2,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR8YH",
+        "origin_country": "Poland",
+        "velocity": 258.8,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "RYR2DD",
+        "origin_country": "Poland",
+        "velocity": 215.97,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "VLG5DJ",
+        "origin_country": "Spain",
+        "velocity": 230.63,
+        "altitude": 10035.54
+    },
+    {
+        "callsign": "RYR35DU",
+        "origin_country": "Poland",
+        "velocity": 248.24,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "VLG4MA",
+        "origin_country": "Spain",
+        "velocity": 56.0,
+        "altitude": 220.98
+    },
+    {
+        "callsign": "RYR51XA",
+        "origin_country": "Poland",
+        "velocity": 220.88,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "ANE89UJ",
+        "origin_country": "Spain",
+        "velocity": 82.93,
+        "altitude": 304.8
+    },
+    {
+        "callsign": "BAL1",
+        "origin_country": "France",
+        "velocity": 6.94,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "FHKRS",
+        "origin_country": "France",
+        "velocity": 70.55,
+        "altitude": 952.5
+    },
+    {
+        "callsign": "EXS53HJ",
+        "origin_country": "United Kingdom",
+        "velocity": 230.08,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "CPA238",
+        "origin_country": "China",
+        "velocity": 270.49,
+        "altitude": 9281.16
+    },
+    {
+        "callsign": "KAL918",
+        "origin_country": "Republic of Korea",
+        "velocity": 2.57,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EJU74KU",
+        "origin_country": "Austria",
+        "velocity": 199.51,
+        "altitude": 7429.5
+    },
+    {
+        "callsign": "N10CD",
+        "origin_country": "United States",
+        "velocity": 84.26,
+        "altitude": 822.96
+    },
+    {
+        "callsign": "EJU123Z",
+        "origin_country": "Austria",
+        "velocity": 4.37,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EJU13CX",
+        "origin_country": "Austria",
+        "velocity": 225.2,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "EJU32XP",
+        "origin_country": "Austria",
+        "velocity": 241.58,
+        "altitude": 10927.08
+    },
+    {
+        "callsign": "QTR037",
+        "origin_country": "Qatar",
+        "velocity": 236.95,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "VLG7KZ",
+        "origin_country": "Spain",
+        "velocity": 193.0,
+        "altitude": 5448.3
+    },
+    {
+        "callsign": "EJU96JG",
+        "origin_country": "Austria",
+        "velocity": 71.3,
+        "altitude": 419.1
+    },
+    {
+        "callsign": "EJU65NU",
+        "origin_country": "Austria",
+        "velocity": 249.39,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "EJU34QD",
+        "origin_country": "Austria",
+        "velocity": 248.53,
+        "altitude": 9753.6
+    },
+    {
+        "callsign": "VLG8755",
+        "origin_country": "Spain",
+        "velocity": 8.75,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AGV01",
+        "origin_country": "Switzerland",
+        "velocity": 70.62,
+        "altitude": 2118.36
+    },
+    {
+        "callsign": "AEE699",
+        "origin_country": "Greece",
+        "velocity": 237.31,
+        "altitude": 11269.98
+    },
+    {
+        "callsign": "AOJ75J",
+        "origin_country": "Austria",
+        "velocity": 233.61,
+        "altitude": 8831.58
+    },
+    {
+        "callsign": "AEE853",
+        "origin_country": "Greece",
+        "velocity": 160.1,
+        "altitude": 3093.72
+    },
+    {
+        "callsign": "QTR33W",
+        "origin_country": "Qatar",
+        "velocity": 240.77,
+        "altitude": 12192.0
+    },
+    {
+        "callsign": "DMWBE",
+        "origin_country": "Germany",
+        "velocity": 55.0,
+        "altitude": 1409.7
+    },
+    {
+        "callsign": "BAW408",
+        "origin_country": "United Kingdom",
+        "velocity": 221.12,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EJU12CF",
+        "origin_country": "Austria",
+        "velocity": 71.33,
+        "altitude": 411.48
+    },
+    {
+        "callsign": "BAW63VP",
+        "origin_country": "United Kingdom",
+        "velocity": 206.67,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "N322CW",
+        "origin_country": "United States",
+        "velocity": 46.89,
+        "altitude": 60.96
+    },
+    {
+        "callsign": "RYR72AV",
+        "origin_country": "Poland",
+        "velocity": 221.45,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EZY37HW",
+        "origin_country": "United Kingdom",
+        "velocity": 223.17,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR4EV",
+        "origin_country": "Poland",
+        "velocity": 212.17,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "FGJCN",
+        "origin_country": "France",
+        "velocity": 47.69,
+        "altitude": 579.12
+    },
+    {
+        "callsign": "EJU81RA",
+        "origin_country": "Austria",
+        "velocity": 229.18,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EJU82CF",
+        "origin_country": "Austria",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "GAC323N",
+        "origin_country": "Austria",
+        "velocity": 178.17,
+        "altitude": 9319.26
+    },
+    {
+        "callsign": "QTR72G",
+        "origin_country": "Qatar",
+        "velocity": 240.71,
+        "altitude": 12192.0
+    },
+    {
+        "callsign": "DMRFG",
+        "origin_country": "Germany",
+        "velocity": 14.85,
+        "altitude": 502.92
+    },
+    {
+        "callsign": "IBE05EM",
+        "origin_country": "Spain",
+        "velocity": 148.5,
+        "altitude": 2095.5
+    },
+    {
+        "callsign": "AFR44SZ",
+        "origin_country": "France",
+        "velocity": 217.06,
+        "altitude": 6256.02
+    },
+    {
+        "callsign": "SWR4ET",
+        "origin_country": "Switzerland",
+        "velocity": 146.11,
+        "altitude": 2118.36
+    },
+    {
+        "callsign": "EDW721D",
+        "origin_country": "Switzerland",
+        "velocity": 147.44,
+        "altitude": 3970.02
+    },
+    {
+        "callsign": "SWR9PW",
+        "origin_country": "Switzerland",
+        "velocity": 206.85,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "SWR461V",
+        "origin_country": "Switzerland",
+        "velocity": 218.62,
+        "altitude": 6949.44
+    },
+    {
+        "callsign": "SWR2HV",
+        "origin_country": "Switzerland",
+        "velocity": 213.01,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "TAP671",
+        "origin_country": "Portugal",
+        "velocity": 194.45,
+        "altitude": 10675.62
+    },
+    {
+        "callsign": "TAP755",
+        "origin_country": "Portugal",
+        "velocity": 207.36,
+        "altitude": 11879.58
+    },
+    {
+        "callsign": "TAP563",
+        "origin_country": "Portugal",
+        "velocity": 210.51,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "SWR115Y",
+        "origin_country": "Switzerland",
+        "velocity": 187.34,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "SWR4Q",
+        "origin_country": "Switzerland",
+        "velocity": 167.91,
+        "altitude": 4130.04
+    },
+    {
+        "callsign": "EJU79BG",
+        "origin_country": "Austria",
+        "velocity": 229.63,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "TAP13HL",
+        "origin_country": "Portugal",
+        "velocity": 181.86,
+        "altitude": 6614.16
+    },
+    {
+        "callsign": "TAP53ED",
+        "origin_country": "Portugal",
+        "velocity": 211.79,
+        "altitude": 11879.58
+    },
+    {
+        "callsign": "SWR7DC",
+        "origin_country": "Switzerland",
+        "velocity": 7.2,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "SWR2EZ",
+        "origin_country": "Switzerland",
+        "velocity": 0.0,
+        "altitude": 381.0
+    },
+    {
+        "callsign": "DLH5TY",
+        "origin_country": "Germany",
+        "velocity": 252.1,
+        "altitude": 9685.02
+    },
+    {
+        "callsign": "DLH44K",
+        "origin_country": "Germany",
+        "velocity": 243.89,
+        "altitude": 9753.6
+    },
+    {
+        "callsign": "DLH3FT",
+        "origin_country": "Germany",
+        "velocity": 86.72,
+        "altitude": 937.26
+    },
+    {
+        "callsign": "DLH067",
+        "origin_country": "Germany",
+        "velocity": 71.77,
+        "altitude": 228.6
+    },
+    {
+        "callsign": "DLH12K",
+        "origin_country": "Germany",
+        "velocity": 251.15,
+        "altitude": 10355.58
+    },
+    {
+        "callsign": "FHASN",
+        "origin_country": "France",
+        "velocity": 66.6,
+        "altitude": 160.02
+    },
+    {
+        "callsign": "HLE01",
+        "origin_country": "United Kingdom",
+        "velocity": 9.27,
+        "altitude": -7.62
+    },
+    {
+        "callsign": "EZY83WK",
+        "origin_country": "United Kingdom",
+        "velocity": 214.48,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "DRAGO741",
+        "origin_country": "France",
+        "velocity": 56.78,
+        "altitude": 944.88
+    },
+    {
+        "callsign": "MILAN80",
+        "origin_country": "France",
+        "velocity": 87.73,
+        "altitude": 1440.18
+    },
+    {
+        "callsign": "DLH7A",
+        "origin_country": "Germany",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "DLH2259",
+        "origin_country": "Germany",
+        "velocity": 243.66,
+        "altitude": 10370.82
+    },
+    {
+        "callsign": "DLH341",
+        "origin_country": "Germany",
+        "velocity": 238.39,
+        "altitude": 11574.78
+    },
+    {
+        "callsign": "DLH05E",
+        "origin_country": "Germany",
+        "velocity": 211.1,
+        "altitude": 4564.38
+    },
+    {
+        "callsign": "MILAN78",
+        "origin_country": "France",
+        "velocity": 124.36,
+        "altitude": 3048.0
+    },
+    {
+        "callsign": "DLH7JV",
+        "origin_country": "Germany",
+        "velocity": 160.4,
+        "altitude": 1531.62
+    },
+    {
+        "callsign": "DRAG381",
+        "origin_country": "France",
+        "velocity": 56.13,
+        "altitude": 1394.46
+    },
+    {
+        "callsign": "DLH17P",
+        "origin_country": "Germany",
+        "velocity": 246.69,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "FGGQU",
+        "origin_country": "France",
+        "velocity": 31.59,
+        "altitude": 91.44
+    },
+    {
+        "callsign": "BENGA97",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "DRAGO34",
+        "origin_country": "France",
+        "velocity": 47.67,
+        "altitude": 76.2
+    },
+    {
+        "callsign": "DLH2PV",
+        "origin_country": "Germany",
+        "velocity": 169.79,
+        "altitude": 3901.44
+    },
+    {
+        "callsign": "EJU91EY",
+        "origin_country": "Austria",
+        "velocity": 229.78,
+        "altitude": 10355.58
+    },
+    {
+        "callsign": "DLH21X",
+        "origin_country": "Germany",
+        "velocity": 248.55,
+        "altitude": 11590.02
+    },
+    {
+        "callsign": "HB1965",
+        "origin_country": "Switzerland",
+        "velocity": 27.3,
+        "altitude": 1211.58
+    },
+    {
+        "callsign": "OOH83",
+        "origin_country": "Belgium",
+        "velocity": 56.41,
+        "altitude": 297.18
+    },
+    {
+        "callsign": "DLH22C",
+        "origin_country": "Germany",
+        "velocity": 247.41,
+        "altitude": 7018.02
+    },
+    {
+        "callsign": "DLH36M",
+        "origin_country": "Germany",
+        "velocity": 250.26,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "DLH195",
+        "origin_country": "Germany",
+        "velocity": 6.43,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EJU45WU",
+        "origin_country": "Austria",
+        "velocity": 245.36,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "DLH7MN",
+        "origin_country": "Germany",
+        "velocity": 201.07,
+        "altitude": 6705.6
+    },
+    {
+        "callsign": "DLH8LX",
+        "origin_country": "Germany",
+        "velocity": 12.86,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EXS152B",
+        "origin_country": "United Kingdom",
+        "velocity": 227.87,
+        "altitude": 11574.78
+    },
+    {
+        "callsign": "EJU68GB",
+        "origin_country": "Austria",
+        "velocity": 248.6,
+        "altitude": 11574.78
+    },
+    {
+        "callsign": "BAW579V",
+        "origin_country": "United Kingdom",
+        "velocity": 7.72,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "BAW577",
+        "origin_country": "United Kingdom",
+        "velocity": 174.62,
+        "altitude": 9646.92
+    },
+    {
+        "callsign": "TAP825",
+        "origin_country": "Portugal",
+        "velocity": 219.41,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "DLH09P",
+        "origin_country": "Germany",
+        "velocity": 10.8,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AEA96LZ",
+        "origin_country": "Spain",
+        "velocity": 214.48,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "LBT542",
+        "origin_country": "Tunisia",
+        "velocity": 231.0,
+        "altitude": 10980.42
+    },
+    {
+        "callsign": "LBT731",
+        "origin_country": "Tunisia",
+        "velocity": 182.95,
+        "altitude": 4671.06
+    },
+    {
+        "callsign": "TVF864L",
+        "origin_country": "France",
+        "velocity": 220.43,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "BAW557H",
+        "origin_country": "United Kingdom",
+        "velocity": 220.11,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "TVF40YE",
+        "origin_country": "France",
+        "velocity": 187.98,
+        "altitude": 5067.3
+    },
+    {
+        "callsign": "TVF88TD",
+        "origin_country": "France",
+        "velocity": 166.11,
+        "altitude": 3398.52
+    },
+    {
+        "callsign": "TVF49FX",
+        "origin_country": "France",
+        "velocity": 243.07,
+        "altitude": 9425.94
+    },
+    {
+        "callsign": "LHX2400",
+        "origin_country": "Germany",
+        "velocity": 13.89,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "CFG7DU",
+        "origin_country": "Germany",
+        "velocity": 240.22,
+        "altitude": 11590.02
+    },
+    {
+        "callsign": "ATL778",
+        "origin_country": "Switzerland",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "TE21",
+        "origin_country": "Switzerland",
+        "velocity": 8.75,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AFR57JG",
+        "origin_country": "France",
+        "velocity": 75.87,
+        "altitude": 464.82
+    },
+    {
+        "callsign": "AFR11EA",
+        "origin_country": "France",
+        "velocity": 135.53,
+        "altitude": 1737.36
+    },
+    {
+        "callsign": "LHX1145",
+        "origin_country": "Germany",
+        "velocity": 265.54,
+        "altitude": 9144.0
+    },
+    {
+        "callsign": "AFR1312",
+        "origin_country": "France",
+        "velocity": 4.63,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EXS8AW",
+        "origin_country": "United Kingdom",
+        "velocity": 234.99,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "AFR76QE",
+        "origin_country": "France",
+        "velocity": 229.1,
+        "altitude": 9753.6
+    },
+    {
+        "callsign": "LHX851",
+        "origin_country": "Germany",
+        "velocity": 3.09,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AFR45KB",
+        "origin_country": "France",
+        "velocity": 67.12,
+        "altitude": 259.08
+    },
+    {
+        "callsign": "AFR71FP",
+        "origin_country": "France",
+        "velocity": 214.61,
+        "altitude": 7010.4
+    },
+    {
+        "callsign": "DAH1082",
+        "origin_country": "Algeria",
+        "velocity": 226.99,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "DAH1157",
+        "origin_country": "Algeria",
+        "velocity": 151.39,
+        "altitude": 2453.64
+    },
+    {
+        "callsign": "DLH583",
+        "origin_country": "Germany",
+        "velocity": 100.91,
+        "altitude": 1310.64
+    },
+    {
+        "callsign": "DLH62A",
+        "origin_country": "Germany",
+        "velocity": 251.99,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "DLH42Y",
+        "origin_country": "Germany",
+        "velocity": 242.08,
+        "altitude": 8069.58
+    },
+    {
+        "callsign": "DLH03W",
+        "origin_country": "Germany",
+        "velocity": 257.78,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "DAH1199",
+        "origin_country": "Algeria",
+        "velocity": 2.57,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "FWZNU",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EZY92QG",
+        "origin_country": "United Kingdom",
+        "velocity": 218.58,
+        "altitude": 7574.28
+    },
+    {
+        "callsign": "DAH1545",
+        "origin_country": "Algeria",
+        "velocity": 228.78,
+        "altitude": 11262.36
+    },
+    {
+        "callsign": "DAH1045",
+        "origin_country": "Tunisia",
+        "velocity": 222.8,
+        "altitude": 6682.74
+    },
+    {
+        "callsign": "LBT844",
+        "origin_country": "Tunisia",
+        "velocity": 191.62,
+        "altitude": 9761.22
+    },
+    {
+        "callsign": "EXS66R",
+        "origin_country": "United Kingdom",
+        "velocity": 237.6,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "LA1",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "NJE169P",
+        "origin_country": "Portugal",
+        "velocity": 126.32,
+        "altitude": 1965.96
+    },
+    {
+        "callsign": "NJE502Y",
+        "origin_country": "Portugal",
+        "velocity": 207.46,
+        "altitude": 12496.8
+    },
+    {
+        "callsign": "BAW73NA",
+        "origin_country": "United Kingdom",
+        "velocity": 230.59,
+        "altitude": 5494.02
+    },
+    {
+        "callsign": "BAW607M",
+        "origin_country": "United Kingdom",
+        "velocity": 216.22,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "RUK6AL",
+        "origin_country": "United Kingdom",
+        "velocity": 244.93,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "RUK29JH",
+        "origin_country": "United Kingdom",
+        "velocity": 236.45,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "GJADN",
+        "origin_country": "United Kingdom",
+        "velocity": 143.58,
+        "altitude": 3962.4
+    },
+    {
+        "callsign": "DLH5AA",
+        "origin_country": "Germany",
+        "velocity": 243.05,
+        "altitude": 10355.58
+    },
+    {
+        "callsign": "DLH7XA",
+        "origin_country": "Germany",
+        "velocity": 244.51,
+        "altitude": 10965.18
+    },
+    {
+        "callsign": "DLH81J",
+        "origin_country": "Germany",
+        "velocity": 260.03,
+        "altitude": 9494.52
+    },
+    {
+        "callsign": "DLH4UP",
+        "origin_country": "Germany",
+        "velocity": 93.27,
+        "altitude": 563.88
+    },
+    {
+        "callsign": "DLH6YJ",
+        "origin_country": "Germany",
+        "velocity": 254.14,
+        "altitude": 9144.0
+    },
+    {
+        "callsign": "TVF739",
+        "origin_country": "France",
+        "velocity": 243.42,
+        "altitude": 12192.0
+    },
+    {
+        "callsign": "TVF7495",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "DLH99M",
+        "origin_country": "Germany",
+        "velocity": 250.79,
+        "altitude": 10980.42
+    },
+    {
+        "callsign": "DLH53C",
+        "origin_country": "Germany",
+        "velocity": 247.4,
+        "altitude": 10957.56
+    },
+    {
+        "callsign": "N/A",
+        "origin_country": "France",
+        "velocity": 52.97,
+        "altitude": 1714.5
+    },
+    {
+        "callsign": "EWG36MP",
+        "origin_country": "Germany",
+        "velocity": 245.61,
+        "altitude": 10980.42
+    },
+    {
+        "callsign": "DLH06N",
+        "origin_country": "Germany",
+        "velocity": 164.16,
+        "altitude": 7376.16
+    },
+    {
+        "callsign": "FHAAT",
+        "origin_country": "France",
+        "velocity": 37.04,
+        "altitude": 365.76
+    },
+    {
+        "callsign": "SWR7PE",
+        "origin_country": "Switzerland",
+        "velocity": 244.42,
+        "altitude": 6202.68
+    },
+    {
+        "callsign": "DLH4JE",
+        "origin_country": "Germany",
+        "velocity": 6.17,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EDW36BD",
+        "origin_country": "Switzerland",
+        "velocity": 237.92,
+        "altitude": 9921.24
+    },
+    {
+        "callsign": "SWR3GH",
+        "origin_country": "Switzerland",
+        "velocity": 231.58,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "TAP93ZS",
+        "origin_country": "Portugal",
+        "velocity": 217.52,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "EJU52ZF",
+        "origin_country": "Austria",
+        "velocity": 2.06,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EZS82KM",
+        "origin_country": "Switzerland",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "SWR2PH",
+        "origin_country": "Switzerland",
+        "velocity": 130.43,
+        "altitude": 2209.8
+    },
+    {
+        "callsign": "SWR9YH",
+        "origin_country": "Switzerland",
+        "velocity": 224.02,
+        "altitude": 7002.78
+    },
+    {
+        "callsign": "SWR1PX",
+        "origin_country": "Switzerland",
+        "velocity": 251.55,
+        "altitude": 9144.0
+    },
+    {
+        "callsign": "AFR18NL",
+        "origin_country": "France",
+        "velocity": 172.0,
+        "altitude": 3977.64
+    },
+    {
+        "callsign": "AFR1060",
+        "origin_country": "France",
+        "velocity": 232.64,
+        "altitude": 10683.24
+    },
+    {
+        "callsign": "EXS19RD",
+        "origin_country": "United Kingdom",
+        "velocity": 212.2,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "LHX02V",
+        "origin_country": "Germany",
+        "velocity": 261.18,
+        "altitude": 8724.9
+    },
+    {
+        "callsign": "SAS93E",
+        "origin_country": "Sweden",
+        "velocity": 4.63,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "TAP939",
+        "origin_country": "Portugal",
+        "velocity": 180.8,
+        "altitude": 5966.46
+    },
+    {
+        "callsign": "TAP44BR",
+        "origin_country": "Portugal",
+        "velocity": 227.38,
+        "altitude": 8039.1
+    },
+    {
+        "callsign": "TAP94VA",
+        "origin_country": "Portugal",
+        "velocity": 213.17,
+        "altitude": 8823.96
+    },
+    {
+        "callsign": "FHUBC",
+        "origin_country": "Denmark",
+        "velocity": 44.8,
+        "altitude": 1066.8
+    },
+    {
+        "callsign": "EJU701M",
+        "origin_country": "Austria",
+        "velocity": 80.58,
+        "altitude": 762.0
+    },
+    {
+        "callsign": "EXS18FG",
+        "origin_country": "United Kingdom",
+        "velocity": 231.48,
+        "altitude": 11879.58
+    },
+    {
+        "callsign": "TUI56Y",
+        "origin_country": "Germany",
+        "velocity": 248.25,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "AFR13WL",
+        "origin_country": "France",
+        "velocity": 80.85,
+        "altitude": 502.92
+    },
+    {
+        "callsign": "AFR18RK",
+        "origin_country": "France",
+        "velocity": 235.67,
+        "altitude": 6835.14
+    },
+    {
+        "callsign": "AFR1496",
+        "origin_country": "France",
+        "velocity": 214.36,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "AFR67FB",
+        "origin_country": "France",
+        "velocity": 259.43,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "AFR72KQ",
+        "origin_country": "France",
+        "velocity": 234.31,
+        "altitude": 9136.38
+    },
+    {
+        "callsign": "AFR7325",
+        "origin_country": "France",
+        "velocity": 199.78,
+        "altitude": 7688.58
+    },
+    {
+        "callsign": "AFR19HU",
+        "origin_country": "France",
+        "velocity": 213.34,
+        "altitude": 7018.02
+    },
+    {
+        "callsign": "AFR38HQ",
+        "origin_country": "France",
+        "velocity": 223.32,
+        "altitude": 7802.88
+    },
+    {
+        "callsign": "AFR86LP",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EJU97XA",
+        "origin_country": "Austria",
+        "velocity": 237.11,
+        "altitude": 11574.78
+    },
+    {
+        "callsign": "AUA144S",
+        "origin_country": "Austria",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AUA48M",
+        "origin_country": "Austria",
+        "velocity": 255.3,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "TAP48M",
+        "origin_country": "Portugal",
+        "velocity": 217.4,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "JVW224",
+        "origin_country": "Austria",
+        "velocity": 4.12,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "TAP473H",
+        "origin_country": "Portugal",
+        "velocity": 211.71,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "KLM60H",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 251.64,
+        "altitude": 11803.38
+    },
+    {
+        "callsign": "TAP543W",
+        "origin_country": "Portugal",
+        "velocity": 209.58,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "TAP403Z",
+        "origin_country": "Portugal",
+        "velocity": 207.47,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "HBVXZ",
+        "origin_country": "Switzerland",
+        "velocity": 221.89,
+        "altitude": 8915.4
+    },
+    {
+        "callsign": "GUSTI2",
+        "origin_country": "Switzerland",
+        "velocity": 0.06,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "ORION1",
+        "origin_country": "Switzerland",
+        "velocity": 8.23,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "RYR49HY",
+        "origin_country": "Ireland",
+        "velocity": 199.77,
+        "altitude": 3573.78
+    },
+    {
+        "callsign": "ZEBRA5",
+        "origin_country": "Switzerland",
+        "velocity": 0.06,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "RYR78JJ",
+        "origin_country": "Ireland",
+        "velocity": 254.56,
+        "altitude": 11590.02
+    },
+    {
+        "callsign": "TRA95G",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 233.19,
+        "altitude": 11894.82
+    },
+    {
+        "callsign": "NJE356A",
+        "origin_country": "Portugal",
+        "velocity": 251.15,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "NJE935Y",
+        "origin_country": "Portugal",
+        "velocity": 74.95,
+        "altitude": 739.14
+    },
+    {
+        "callsign": "KLM16K",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 245.46,
+        "altitude": 10355.58
+    },
+    {
+        "callsign": "FGTPK",
+        "origin_country": "France",
+        "velocity": 52.08,
+        "altitude": 1310.64
+    },
+    {
+        "callsign": "TRA93Q",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 226.56,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "DCCBH",
+        "origin_country": "Germany",
+        "velocity": 194.12,
+        "altitude": 6096.0
+    },
+    {
+        "callsign": "KLM33K",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 230.54,
+        "altitude": 9502.14
+    },
+    {
+        "callsign": "CCA897",
+        "origin_country": "China",
+        "velocity": 225.38,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "RYR17MN",
+        "origin_country": "Ireland",
+        "velocity": 241.73,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "3AMPJ",
+        "origin_country": "Monaco",
+        "velocity": 18.73,
+        "altitude": 91.44
+    },
+    {
+        "callsign": "RYR2626",
+        "origin_country": "Ireland",
+        "velocity": 239.31,
+        "altitude": 11711.94
+    },
+    {
+        "callsign": "ITY1198",
+        "origin_country": "Ireland",
+        "velocity": 163.13,
+        "altitude": 1386.84
+    },
+    {
+        "callsign": "RYR3423",
+        "origin_country": "Ireland",
+        "velocity": 162.53,
+        "altitude": 5250.18
+    },
+    {
+        "callsign": "RYR34KB",
+        "origin_country": "Ireland",
+        "velocity": 225.54,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "VPCHA",
+        "origin_country": "United Kingdom",
+        "velocity": 0.0,
+        "altitude": 388.62
+    },
+    {
+        "callsign": "THY2DQ",
+        "origin_country": "Turkey",
+        "velocity": 250.42,
+        "altitude": 9113.52
+    },
+    {
+        "callsign": "VPCZR",
+        "origin_country": "United Kingdom",
+        "velocity": 38.68,
+        "altitude": 99.06
+    },
+    {
+        "callsign": "TUI2XA",
+        "origin_country": "Germany",
+        "velocity": 253.87,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "TRA23F",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 219.36,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "EIN736",
+        "origin_country": "Ireland",
+        "velocity": 233.49,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EIN429",
+        "origin_country": "Ireland",
+        "velocity": 226.6,
+        "altitude": 10210.8
+    },
+    {
+        "callsign": "ALK503",
+        "origin_country": "Sri Lanka",
+        "velocity": 219.33,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "RYR693D",
+        "origin_country": "Ireland",
+        "velocity": 131.59,
+        "altitude": 1844.04
+    },
+    {
+        "callsign": "N190JA",
+        "origin_country": "United States",
+        "velocity": 232.01,
+        "altitude": 13106.4
+    },
+    {
+        "callsign": "RYR86NE",
+        "origin_country": "Ireland",
+        "velocity": 228.02,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "BAW293",
+        "origin_country": "United Kingdom",
+        "velocity": 217.27,
+        "altitude": 9128.76
+    },
+    {
+        "callsign": "CSR506Z",
+        "origin_country": "France",
+        "velocity": 73.21,
+        "altitude": 1653.54
+    },
+    {
+        "callsign": "NJE229R",
+        "origin_country": "Portugal",
+        "velocity": 237.04,
+        "altitude": 10965.18
+    },
+    {
+        "callsign": "RYR3EY",
+        "origin_country": "Ireland",
+        "velocity": 221.68,
+        "altitude": 9227.82
+    },
+    {
+        "callsign": "RYR64QD",
+        "origin_country": "Ireland",
+        "velocity": 82.39,
+        "altitude": 647.7
+    },
+    {
+        "callsign": "HBVGJ",
+        "origin_country": "Switzerland",
+        "velocity": 214.25,
+        "altitude": 7208.52
+    },
+    {
+        "callsign": "TAR655",
+        "origin_country": "Tunisia",
+        "velocity": 5.14,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "RYR30EW",
+        "origin_country": "Ireland",
+        "velocity": 222.19,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR76RK",
+        "origin_country": "Ireland",
+        "velocity": 236.45,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR6MZ",
+        "origin_country": "Ireland",
+        "velocity": 221.1,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "RYR9SL",
+        "origin_country": "Ireland",
+        "velocity": 245.87,
+        "altitude": 10256.52
+    },
+    {
+        "callsign": "RYR7CY",
+        "origin_country": "Ireland",
+        "velocity": 171.28,
+        "altitude": 3314.7
+    },
+    {
+        "callsign": "CTN414",
+        "origin_country": "Croatia",
+        "velocity": 4.12,
+        "altitude": 60.96
+    },
+    {
+        "callsign": "RYR1DC",
+        "origin_country": "Ireland",
+        "velocity": 242.17,
+        "altitude": 7825.74
+    },
+    {
+        "callsign": "ISR116",
+        "origin_country": "Romania",
+        "velocity": 253.08,
+        "altitude": 10652.76
+    },
+    {
+        "callsign": "SXS2HM",
+        "origin_country": "Turkey",
+        "velocity": 216.9,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "RYR3NR",
+        "origin_country": "Ireland",
+        "velocity": 234.99,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "AFR42VQ",
+        "origin_country": "France",
+        "velocity": 68.1,
+        "altitude": 106.68
+    },
+    {
+        "callsign": "RYR70FL",
+        "origin_country": "Ireland",
+        "velocity": 250.59,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "RYR91QV",
+        "origin_country": "Ireland",
+        "velocity": 227.48,
+        "altitude": 12496.8
+    },
+    {
+        "callsign": "RYR368B",
+        "origin_country": "Ireland",
+        "velocity": 217.72,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "RYR6LU",
+        "origin_country": "Ireland",
+        "velocity": 223.52,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EIN7TE",
+        "origin_country": "Ireland",
+        "velocity": 233.56,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "JAF63D",
+        "origin_country": "Belgium",
+        "velocity": 205.32,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "FGTEZ",
+        "origin_country": "France",
+        "velocity": 60.23,
+        "altitude": 1127.76
+    },
+    {
+        "callsign": "RJB302",
+        "origin_country": "Greece",
+        "velocity": 92.96,
+        "altitude": 1211.58
+    },
+    {
+        "callsign": "TRA341M",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 234.17,
+        "altitude": 11879.58
+    },
+    {
+        "callsign": "CTN71F",
+        "origin_country": "Croatia",
+        "velocity": 254.93,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "CFG4DY",
+        "origin_country": "Croatia",
+        "velocity": 12.35,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "QAV30E",
+        "origin_country": "Czech Republic",
+        "velocity": 149.93,
+        "altitude": 4846.32
+    },
+    {
+        "callsign": "BAW451",
+        "origin_country": "United Kingdom",
+        "velocity": 227.54,
+        "altitude": 11574.78
+    },
+    {
+        "callsign": "BAW621",
+        "origin_country": "United Kingdom",
+        "velocity": 199.26,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "KLM10X",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 256.86,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "VOE77PD",
+        "origin_country": "Romania",
+        "velocity": 243.28,
+        "altitude": 10660.38
+    },
+    {
+        "callsign": "RYR12WW",
+        "origin_country": "Ireland",
+        "velocity": 221.1,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR1LB",
+        "origin_country": "Ireland",
+        "velocity": 231.92,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR9EY",
+        "origin_country": "Ireland",
+        "velocity": 197.11,
+        "altitude": 3162.3
+    },
+    {
+        "callsign": "SXS4WE",
+        "origin_country": "Turkey",
+        "velocity": 222.13,
+        "altitude": 7688.58
+    },
+    {
+        "callsign": "EZY91VY",
+        "origin_country": "United Kingdom",
+        "velocity": 231.05,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "RYR1WU",
+        "origin_country": "Ireland",
+        "velocity": 240.08,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR2ST",
+        "origin_country": "Ireland",
+        "velocity": 230.83,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "RYR3932",
+        "origin_country": "Ireland",
+        "velocity": 202.68,
+        "altitude": 4907.28
+    },
+    {
+        "callsign": "RYR8ZP",
+        "origin_country": "Ireland",
+        "velocity": 208.93,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "TJT38WP",
+        "origin_country": "France",
+        "velocity": 151.88,
+        "altitude": 6400.8
+    },
+    {
+        "callsign": "EZY35TH",
+        "origin_country": "United Kingdom",
+        "velocity": 228.53,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "DMTLB",
+        "origin_country": "Germany",
+        "velocity": 44.43,
+        "altitude": 281.94
+    },
+    {
+        "callsign": "IBE0676",
+        "origin_country": "Spain",
+        "velocity": 213.64,
+        "altitude": 7612.38
+    },
+    {
+        "callsign": "VLG8944",
+        "origin_country": "Spain",
+        "velocity": 112.79,
+        "altitude": 1645.92
+    },
+    {
+        "callsign": "TOM268",
+        "origin_country": "United Kingdom",
+        "velocity": 245.66,
+        "altitude": 9768.84
+    },
+    {
+        "callsign": "DMZWT",
+        "origin_country": "Germany",
+        "velocity": 25.72,
+        "altitude": 152.4
+    },
+    {
+        "callsign": "AFR1605",
+        "origin_country": "France",
+        "velocity": 195.89,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "IBE09KW",
+        "origin_country": "Spain",
+        "velocity": 247.33,
+        "altitude": 11574.78
+    },
+    {
+        "callsign": "AFR31LY",
+        "origin_country": "France",
+        "velocity": 98.05,
+        "altitude": 1005.84
+    },
+    {
+        "callsign": "AFR17WA",
+        "origin_country": "France",
+        "velocity": 8.23,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "KLM30U",
+        "origin_country": "Germany",
+        "velocity": 237.74,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "EZY69LE",
+        "origin_country": "United Kingdom",
+        "velocity": 214.93,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "IBSAL",
+        "origin_country": "Italy",
+        "velocity": 33.44,
+        "altitude": 182.88
+    },
+    {
+        "callsign": "HBKCJ",
+        "origin_country": "Switzerland",
+        "velocity": 48.43,
+        "altitude": 1623.06
+    },
+    {
+        "callsign": "RWD701",
+        "origin_country": "Rwanda",
+        "velocity": 6.17,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "HBQZH",
+        "origin_country": "Switzerland",
+        "velocity": 4.85,
+        "altitude": 556.26
+    },
+    {
+        "callsign": "RYR15LX",
+        "origin_country": "Ireland",
+        "velocity": 230.42,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "LA5",
+        "origin_country": "France",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "RYR96UL",
+        "origin_country": "Ireland",
+        "velocity": 221.11,
+        "altitude": 6614.16
+    },
+    {
+        "callsign": "RYR84CJ",
+        "origin_country": "Ireland",
+        "velocity": 244.38,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "EZY62HN",
+        "origin_country": "United Kingdom",
+        "velocity": 228.83,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "MSC2920",
+        "origin_country": "Egypt",
+        "velocity": 132.18,
+        "altitude": 4511.04
+    },
+    {
+        "callsign": "EZY21DU",
+        "origin_country": "United Kingdom",
+        "velocity": 211.6,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EZY25GY",
+        "origin_country": "United Kingdom",
+        "velocity": 218.34,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "TVF83YX",
+        "origin_country": "France",
+        "velocity": 241.13,
+        "altitude": 9090.66
+    },
+    {
+        "callsign": "TVF52XA",
+        "origin_country": "France",
+        "velocity": 167.73,
+        "altitude": 4511.04
+    },
+    {
+        "callsign": "EZY92MF",
+        "origin_country": "United Kingdom",
+        "velocity": 226.04,
+        "altitude": 11894.82
+    },
+    {
+        "callsign": "EXS93G",
+        "origin_country": "United Kingdom",
+        "velocity": 233.03,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "FHGTB",
+        "origin_country": "France",
+        "velocity": 53.47,
+        "altitude": 861.06
+    },
+    {
+        "callsign": "EZY65PM",
+        "origin_country": "United Kingdom",
+        "velocity": 225.65,
+        "altitude": 7642.86
+    },
+    {
+        "callsign": "EZY63AE",
+        "origin_country": "United Kingdom",
+        "velocity": 236.96,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "EZY28PH",
+        "origin_country": "United Kingdom",
+        "velocity": 213.78,
+        "altitude": 9631.68
+    },
+    {
+        "callsign": "TVF8393",
+        "origin_country": "France",
+        "velocity": 231.42,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "TVF87KZ",
+        "origin_country": "France",
+        "velocity": 232.86,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "MSC2953",
+        "origin_country": "Egypt",
+        "velocity": 0.26,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "TVF63AL",
+        "origin_country": "France",
+        "velocity": 241.9,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "TVF64YY",
+        "origin_country": "France",
+        "velocity": 214.52,
+        "altitude": 10774.68
+    },
+    {
+        "callsign": "FPO536",
+        "origin_country": "France",
+        "velocity": 92.96,
+        "altitude": 1371.6
+    },
+    {
+        "callsign": "MSR801",
+        "origin_country": "Egypt",
+        "velocity": 231.59,
+        "altitude": 11574.78
+    },
+    {
+        "callsign": "AGH21B",
+        "origin_country": "France",
+        "velocity": 131.01,
+        "altitude": 8534.4
+    },
+    {
+        "callsign": "N23AR",
+        "origin_country": "United States",
+        "velocity": 2.06,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EZS27FR",
+        "origin_country": "Switzerland",
+        "velocity": 221.05,
+        "altitude": 9144.0
+    },
+    {
+        "callsign": "NOZ62H",
+        "origin_country": "Norway",
+        "velocity": 186.75,
+        "altitude": 8351.52
+    },
+    {
+        "callsign": "AAE38",
+        "origin_country": "Malta",
+        "velocity": 144.18,
+        "altitude": 3063.24
+    },
+    {
+        "callsign": "EZS21NY",
+        "origin_country": "Switzerland",
+        "velocity": 172.59,
+        "altitude": 4137.66
+    },
+    {
+        "callsign": "EZS34AF",
+        "origin_country": "Switzerland",
+        "velocity": 211.59,
+        "altitude": 9906.0
+    },
+    {
+        "callsign": "EZS83KB",
+        "origin_country": "Switzerland",
+        "velocity": 178.22,
+        "altitude": 3528.06
+    },
+    {
+        "callsign": "EZS31JB",
+        "origin_country": "Switzerland",
+        "velocity": 224.89,
+        "altitude": 10507.98
+    },
+    {
+        "callsign": "BCS216P",
+        "origin_country": "Spain",
+        "velocity": 239.87,
+        "altitude": 12192.0
+    },
+    {
+        "callsign": "IBE07PM",
+        "origin_country": "Spain",
+        "velocity": 186.57,
+        "altitude": 8862.06
+    },
+    {
+        "callsign": "IBB90ZL",
+        "origin_country": "Spain",
+        "velocity": 216.76,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EZS14EZ",
+        "origin_country": "Switzerland",
+        "velocity": 209.03,
+        "altitude": 10675.62
+    },
+    {
+        "callsign": "AJO608",
+        "origin_country": "Malta",
+        "velocity": 196.46,
+        "altitude": 8542.02
+    },
+    {
+        "callsign": "KMM466",
+        "origin_country": "Malta",
+        "velocity": 68.27,
+        "altitude": 220.98
+    },
+    {
+        "callsign": "FIN5DA",
+        "origin_country": "Finland",
+        "velocity": 226.88,
+        "altitude": 8183.88
+    },
+    {
+        "callsign": "FIN7YA",
+        "origin_country": "Finland",
+        "velocity": 254.36,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "EJU87XV",
+        "origin_country": "Switzerland",
+        "velocity": 222.34,
+        "altitude": 7917.18
+    },
+    {
+        "callsign": "TOM3BJ",
+        "origin_country": "United Kingdom",
+        "velocity": 257.42,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR623K",
+        "origin_country": "Malta",
+        "velocity": 243.5,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "ILRHQ",
+        "origin_country": "Italy",
+        "velocity": 37.57,
+        "altitude": 640.08
+    },
+    {
+        "callsign": "RYR80XD",
+        "origin_country": "Malta",
+        "velocity": 247.44,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "RYR9XF",
+        "origin_country": "Malta",
+        "velocity": 230.85,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "AEZ2363",
+        "origin_country": "Malta",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "HBQQZ",
+        "origin_country": "Switzerland",
+        "velocity": 3.6,
+        "altitude": 1074.42
+    },
+    {
+        "callsign": "RYR8QN",
+        "origin_country": "Ireland",
+        "velocity": 226.16,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "RYR1FR",
+        "origin_country": "Malta",
+        "velocity": 245.8,
+        "altitude": 8595.36
+    },
+    {
+        "callsign": "ITY1282",
+        "origin_country": "Ireland",
+        "velocity": 153.4,
+        "altitude": 2880.36
+    },
+    {
+        "callsign": "VOE2438",
+        "origin_country": "Spain",
+        "velocity": 168.79,
+        "altitude": 3261.36
+    },
+    {
+        "callsign": "VOE1SM",
+        "origin_country": "Spain",
+        "velocity": 93.35,
+        "altitude": 914.4
+    },
+    {
+        "callsign": "EZY306H",
+        "origin_country": "United Kingdom",
+        "velocity": 103.78,
+        "altitude": 1760.22
+    },
+    {
+        "callsign": "BAW616",
+        "origin_country": "United Kingdom",
+        "velocity": 227.55,
+        "altitude": 10675.62
+    },
+    {
+        "callsign": "BAW751",
+        "origin_country": "United Kingdom",
+        "velocity": 116.63,
+        "altitude": 2438.4
+    },
+    {
+        "callsign": "FLYCO4",
+        "origin_country": "France",
+        "velocity": 4.89,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "IBE0580",
+        "origin_country": "Spain",
+        "velocity": 217.9,
+        "altitude": 10058.4
+    },
+    {
+        "callsign": "AEA26LC",
+        "origin_country": "Spain",
+        "velocity": 213.89,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "AEA32SL",
+        "origin_country": "Spain",
+        "velocity": 227.78,
+        "altitude": 9166.86
+    },
+    {
+        "callsign": "FHCAA",
+        "origin_country": "France",
+        "velocity": 49.12,
+        "altitude": 662.94
+    },
+    {
+        "callsign": "RYR38PL",
+        "origin_country": "Ireland",
+        "velocity": 225.41,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "AEA58NT",
+        "origin_country": "Spain",
+        "velocity": 219.91,
+        "altitude": 8450.58
+    },
+    {
+        "callsign": "ITY165",
+        "origin_country": "Ireland",
+        "velocity": 236.96,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "AEA14VZ",
+        "origin_country": "Spain",
+        "velocity": 210.69,
+        "altitude": 11003.28
+    },
+    {
+        "callsign": "SSZ9D",
+        "origin_country": "United Kingdom",
+        "velocity": 0.06,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "BCS225P",
+        "origin_country": "Spain",
+        "velocity": 248.22,
+        "altitude": 9624.06
+    },
+    {
+        "callsign": "AEA59DQ",
+        "origin_country": "Spain",
+        "velocity": 215.94,
+        "altitude": 10645.14
+    },
+    {
+        "callsign": "HBYAF",
+        "origin_country": "Switzerland",
+        "velocity": 78.82,
+        "altitude": 1638.3
+    },
+    {
+        "callsign": "RYR7D",
+        "origin_country": "Ireland",
+        "velocity": 219.26,
+        "altitude": 11247.12
+    },
+    {
+        "callsign": "CPV822",
+        "origin_country": "Italy",
+        "velocity": 63.45,
+        "altitude": 762.0
+    },
+    {
+        "callsign": "COBRA01",
+        "origin_country": "France",
+        "velocity": 5.66,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "OYO10",
+        "origin_country": "France",
+        "velocity": 98.58,
+        "altitude": 4061.46
+    },
+    {
+        "callsign": "EWG5R",
+        "origin_country": "Malta",
+        "velocity": 219.63,
+        "altitude": 11285.22
+    },
+    {
+        "callsign": "AEA87NM",
+        "origin_country": "Spain",
+        "velocity": 212.48,
+        "altitude": 10287.0
+    },
+    {
+        "callsign": "RYR31JD",
+        "origin_country": "Ireland",
+        "velocity": 218.56,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "WZZ3384",
+        "origin_country": "Malta",
+        "velocity": 99.89,
+        "altitude": 1691.64
+    },
+    {
+        "callsign": "RYR67AJ",
+        "origin_country": "Ireland",
+        "velocity": 235.25,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR409",
+        "origin_country": "Ireland",
+        "velocity": 262.05,
+        "altitude": 10690.86
+    },
+    {
+        "callsign": "SAMU80",
+        "origin_country": "France",
+        "velocity": 15.2,
+        "altitude": 137.16
+    },
+    {
+        "callsign": "EWG1W",
+        "origin_country": "Malta",
+        "velocity": 206.29,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "EWG47B",
+        "origin_country": "Malta",
+        "velocity": 79.43,
+        "altitude": 457.2
+    },
+    {
+        "callsign": "JAF9FB",
+        "origin_country": "Belgium",
+        "velocity": 232.91,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "RYR73EJ",
+        "origin_country": "Ireland",
+        "velocity": 245.93,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "JAF9EG",
+        "origin_country": "Belgium",
+        "velocity": 237.94,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "RYR2UX",
+        "origin_country": "Ireland",
+        "velocity": 234.93,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "FHCGG",
+        "origin_country": "France",
+        "velocity": 5.66,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "WZZ477",
+        "origin_country": "Malta",
+        "velocity": 209.41,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "ITY573",
+        "origin_country": "Ireland",
+        "velocity": 76.2,
+        "altitude": 1043.94
+    },
+    {
+        "callsign": "AEA82JD",
+        "origin_country": "Spain",
+        "velocity": 222.02,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EWG9Q",
+        "origin_country": "Malta",
+        "velocity": 256.7,
+        "altitude": 11894.82
+    },
+    {
+        "callsign": "EWG80BG",
+        "origin_country": "Malta",
+        "velocity": 214.95,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EWG28E",
+        "origin_country": "Malta",
+        "velocity": 224.99,
+        "altitude": 11285.22
+    },
+    {
+        "callsign": "RYR7844",
+        "origin_country": "Ireland",
+        "velocity": 244.09,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR86JJ",
+        "origin_country": "Ireland",
+        "velocity": 257.17,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR55ED",
+        "origin_country": "Ireland",
+        "velocity": 0.06,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "RYR36HK",
+        "origin_country": "Malta",
+        "velocity": 242.92,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "SAS579",
+        "origin_country": "Ireland",
+        "velocity": 219.95,
+        "altitude": 7566.66
+    },
+    {
+        "callsign": "RYR43TW",
+        "origin_country": "Ireland",
+        "velocity": 223.01,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR2VG",
+        "origin_country": "Ireland",
+        "velocity": 236.13,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "RYR425M",
+        "origin_country": "Ireland",
+        "velocity": 226.6,
+        "altitude": 10264.14
+    },
+    {
+        "callsign": "RYR5KQ",
+        "origin_country": "Malta",
+        "velocity": 177.1,
+        "altitude": 4511.04
+    },
+    {
+        "callsign": "RYR36NY",
+        "origin_country": "Ireland",
+        "velocity": 229.16,
+        "altitude": 11285.22
+    },
+    {
+        "callsign": "EZY96TY",
+        "origin_country": "United Kingdom",
+        "velocity": 222.28,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EZY89DE",
+        "origin_country": "United Kingdom",
+        "velocity": 234.36,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "EWG18C",
+        "origin_country": "Malta",
+        "velocity": 150.17,
+        "altitude": 3078.48
+    },
+    {
+        "callsign": "CFE8467",
+        "origin_country": "United Kingdom",
+        "velocity": 140.38,
+        "altitude": 2918.46
+    },
+    {
+        "callsign": "RYR49RX",
+        "origin_country": "Ireland",
+        "velocity": 234.32,
+        "altitude": 10767.06
+    },
+    {
+        "callsign": "RYR4TL",
+        "origin_country": "Ireland",
+        "velocity": 251.99,
+        "altitude": 9753.6
+    },
+    {
+        "callsign": "RYR863C",
+        "origin_country": "Ireland",
+        "velocity": 249.18,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "RYR89HU",
+        "origin_country": "Ireland",
+        "velocity": 187.68,
+        "altitude": 5783.58
+    },
+    {
+        "callsign": "MBIGG",
+        "origin_country": "United Kingdom",
+        "velocity": 236.03,
+        "altitude": 11750.04
+    },
+    {
+        "callsign": "RYR2095",
+        "origin_country": "Ireland",
+        "velocity": 257.66,
+        "altitude": 11574.78
+    },
+    {
+        "callsign": "RYR17PE",
+        "origin_country": "Ireland",
+        "velocity": 232.76,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "RYR1BT",
+        "origin_country": "Ireland",
+        "velocity": 248.17,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR99SH",
+        "origin_country": "Malta",
+        "velocity": 243.93,
+        "altitude": 10980.42
+    },
+    {
+        "callsign": "RYR3GM",
+        "origin_country": "Ireland",
+        "velocity": 247.01,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR2CK",
+        "origin_country": "Ireland",
+        "velocity": 139.53,
+        "altitude": 2750.82
+    },
+    {
+        "callsign": "RYR367K",
+        "origin_country": "Malta",
+        "velocity": 218.97,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "LA6",
+        "origin_country": "France",
+        "velocity": 3.09,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "KFE835",
+        "origin_country": "Malta",
+        "velocity": 228.01,
+        "altitude": 11201.4
+    },
+    {
+        "callsign": "RYR7ZV",
+        "origin_country": "Malta",
+        "velocity": 262.42,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR77QQ",
+        "origin_country": "Malta",
+        "velocity": 218.57,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "RYR1Q",
+        "origin_country": "Malta",
+        "velocity": 234.77,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR22RD",
+        "origin_country": "Ireland",
+        "velocity": 246.75,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "LXM005Z",
+        "origin_country": "Malta",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "RYR59CM",
+        "origin_country": "Malta",
+        "velocity": 233.86,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "IBB54YD",
+        "origin_country": "Spain",
+        "velocity": 216.61,
+        "altitude": 11109.96
+    },
+    {
+        "callsign": "EWG590",
+        "origin_country": "Germany",
+        "velocity": 217.17,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "ANE51JJ",
+        "origin_country": "Spain",
+        "velocity": 215.48,
+        "altitude": 8610.6
+    },
+    {
+        "callsign": "RYR67ZN",
+        "origin_country": "Malta",
+        "velocity": 154.47,
+        "altitude": 3657.6
+    },
+    {
+        "callsign": "LOG9CT",
+        "origin_country": "United Kingdom",
+        "velocity": 4.89,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AFR1823",
+        "origin_country": "France",
+        "velocity": 64.0,
+        "altitude": 121.92
+    },
+    {
+        "callsign": "RYR67RW",
+        "origin_country": "Ireland",
+        "velocity": 234.57,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "CAN31",
+        "origin_country": "Italy",
+        "velocity": 85.73,
+        "altitude": 769.62
+    },
+    {
+        "callsign": "EXS36AM",
+        "origin_country": "United Kingdom",
+        "velocity": 223.92,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "ITY1639",
+        "origin_country": "Ireland",
+        "velocity": 109.89,
+        "altitude": 1386.84
+    },
+    {
+        "callsign": "ITY354",
+        "origin_country": "Ireland",
+        "velocity": 110.09,
+        "altitude": 2087.88
+    },
+    {
+        "callsign": "RYR40HP",
+        "origin_country": "Ireland",
+        "velocity": 258.15,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "RYR48JZ",
+        "origin_country": "Ireland",
+        "velocity": 235.49,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "RYR99CK",
+        "origin_country": "Ireland",
+        "velocity": 231.71,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "VJH763",
+        "origin_country": "Germany",
+        "velocity": 234.19,
+        "altitude": 7094.22
+    },
+    {
+        "callsign": "RYR88PX",
+        "origin_country": "Malta",
+        "velocity": 119.41,
+        "altitude": 1379.22
+    },
+    {
+        "callsign": "FJGDG",
+        "origin_country": "France",
+        "velocity": 57.26,
+        "altitude": 2263.14
+    },
+    {
+        "callsign": "RYR13CC",
+        "origin_country": "Malta",
+        "velocity": 222.88,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "SAS1573",
+        "origin_country": "Ireland",
+        "velocity": 210.52,
+        "altitude": 11879.58
+    },
+    {
+        "callsign": "FHBTH",
+        "origin_country": "France",
+        "velocity": 40.39,
+        "altitude": 388.62
+    },
+    {
+        "callsign": "WMT1SU",
+        "origin_country": "Malta",
+        "velocity": 235.42,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "FBU72J",
+        "origin_country": "France",
+        "velocity": 235.57,
+        "altitude": 9067.8
+    },
+    {
+        "callsign": "ANA216",
+        "origin_country": "Japan",
+        "velocity": 181.89,
+        "altitude": 4312.92
+    },
+    {
+        "callsign": "VJH738",
+        "origin_country": "Germany",
+        "velocity": 187.65,
+        "altitude": 6294.12
+    },
+    {
+        "callsign": "WMT376",
+        "origin_country": "Malta",
+        "velocity": 0.06,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "TFL77D",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 247.11,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "RYR76SW",
+        "origin_country": "Malta",
+        "velocity": 81.56,
+        "altitude": 320.04
+    },
+    {
+        "callsign": "FBU91S",
+        "origin_country": "France",
+        "velocity": 123.71,
+        "altitude": 1211.58
+    },
+    {
+        "callsign": "RYR6CB",
+        "origin_country": "Malta",
+        "velocity": 234.73,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "AFR84RP",
+        "origin_country": "France",
+        "velocity": 191.8,
+        "altitude": 7315.2
+    },
+    {
+        "callsign": "VOE2GE",
+        "origin_country": "Spain",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AFR29PB",
+        "origin_country": "France",
+        "velocity": 104.95,
+        "altitude": 1143.0
+    },
+    {
+        "callsign": "AFR1453",
+        "origin_country": "France",
+        "velocity": 66.56,
+        "altitude": 99.06
+    },
+    {
+        "callsign": "ABR5YS",
+        "origin_country": "Ireland",
+        "velocity": 147.67,
+        "altitude": 3032.76
+    },
+    {
+        "callsign": "RYR1TZ",
+        "origin_country": "Malta",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "RYR75ND",
+        "origin_country": "Malta",
+        "velocity": 246.44,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "ASL20T",
+        "origin_country": "Serbia",
+        "velocity": 139.07,
+        "altitude": 2537.46
+    },
+    {
+        "callsign": "RYR7422",
+        "origin_country": "Malta",
+        "velocity": 1.54,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "RYR59QQ",
+        "origin_country": "Malta",
+        "velocity": 214.54,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR1139",
+        "origin_country": "Malta",
+        "velocity": 248.39,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "KLM20T",
+        "origin_country": "Kingdom of the Netherlands",
+        "velocity": 243.24,
+        "altitude": 11788.14
+    },
+    {
+        "callsign": "RYR61ME",
+        "origin_country": "Malta",
+        "velocity": 241.96,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "RYR7KQ",
+        "origin_country": "Malta",
+        "velocity": 210.12,
+        "altitude": 5897.88
+    },
+    {
+        "callsign": "CXI21PG",
+        "origin_country": "Malta",
+        "velocity": 237.31,
+        "altitude": 9144.0
+    },
+    {
+        "callsign": "EZY12YX",
+        "origin_country": "United Kingdom",
+        "velocity": 211.11,
+        "altitude": 8831.58
+    },
+    {
+        "callsign": "RYR1EP",
+        "origin_country": "Malta",
+        "velocity": 220.73,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR48NP",
+        "origin_country": "Malta",
+        "velocity": 214.27,
+        "altitude": 10614.66
+    },
+    {
+        "callsign": "EZY32KL",
+        "origin_country": "United Kingdom",
+        "velocity": 225.56,
+        "altitude": 8359.14
+    },
+    {
+        "callsign": "EZY52JX",
+        "origin_country": "United Kingdom",
+        "velocity": 202.34,
+        "altitude": 5509.26
+    },
+    {
+        "callsign": "RYR9PJ",
+        "origin_country": "Malta",
+        "velocity": 233.04,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR382",
+        "origin_country": "Malta",
+        "velocity": 220.48,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "RYR851J",
+        "origin_country": "Malta",
+        "velocity": 236.79,
+        "altitude": 11574.78
+    },
+    {
+        "callsign": "RYR51MC",
+        "origin_country": "Malta",
+        "velocity": 227.78,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "RYR4CT",
+        "origin_country": "Malta",
+        "velocity": 242.4,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "RYR51WN",
+        "origin_country": "Malta",
+        "velocity": 210.6,
+        "altitude": 8107.68
+    },
+    {
+        "callsign": "RYR75TJ",
+        "origin_country": "Malta",
+        "velocity": 244.91,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "RYR81CB",
+        "origin_country": "Malta",
+        "velocity": 220.87,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "RYR12QX",
+        "origin_country": "Malta",
+        "velocity": 197.43,
+        "altitude": 6377.94
+    },
+    {
+        "callsign": "AEA11HB",
+        "origin_country": "Spain",
+        "velocity": 226.1,
+        "altitude": 11887.2
+    },
+    {
+        "callsign": "EWG2CA",
+        "origin_country": "Germany",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EWG9H",
+        "origin_country": "Germany",
+        "velocity": 3.6,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "RYR5UM",
+        "origin_country": "Malta",
+        "velocity": 180.79,
+        "altitude": 8869.68
+    },
+    {
+        "callsign": "RYR48XE",
+        "origin_country": "Malta",
+        "velocity": 221.68,
+        "altitude": 9144.0
+    },
+    {
+        "callsign": "NJE609P",
+        "origin_country": "Portugal",
+        "velocity": 212.28,
+        "altitude": 13716.0
+    },
+    {
+        "callsign": "NJE646K",
+        "origin_country": "Portugal",
+        "velocity": 222.13,
+        "altitude": 13106.4
+    },
+    {
+        "callsign": "SWR351E",
+        "origin_country": "Switzerland",
+        "velocity": 0.51,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "RYR6HH",
+        "origin_country": "Ireland",
+        "velocity": 216.8,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "RYR8511",
+        "origin_country": "Ireland",
+        "velocity": 230.3,
+        "altitude": 9959.34
+    },
+    {
+        "callsign": "VJT467",
+        "origin_country": "Malta",
+        "velocity": 233.75,
+        "altitude": 13716.0
+    },
+    {
+        "callsign": "RYR2ET",
+        "origin_country": "Ireland",
+        "velocity": 245.49,
+        "altitude": 11582.4
+    },
+    {
+        "callsign": "SAS609",
+        "origin_country": "Ireland",
+        "velocity": 0.0,
+        "altitude": 381.0
+    },
+    {
+        "callsign": "AFR551",
+        "origin_country": "France",
+        "velocity": 213.67,
+        "altitude": 6096.0
+    },
+    {
+        "callsign": "FHRAO",
+        "origin_country": "France",
+        "velocity": 87.38,
+        "altitude": 3657.6
+    },
+    {
+        "callsign": "EXS77LH",
+        "origin_country": "United Kingdom",
+        "velocity": 222.53,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "EFW93PM",
+        "origin_country": "United Kingdom",
+        "velocity": 237.36,
+        "altitude": 11285.22
+    },
+    {
+        "callsign": "EXS56R",
+        "origin_country": "United Kingdom",
+        "velocity": 238.08,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "EXS28PC",
+        "origin_country": "United Kingdom",
+        "velocity": 232.01,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "BAW795",
+        "origin_country": "United Kingdom",
+        "velocity": 221.42,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "EZY84XM",
+        "origin_country": "United Kingdom",
+        "velocity": 221.1,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "SVA904",
+        "origin_country": "Saudi Arabia",
+        "velocity": 176.0,
+        "altitude": 3329.94
+    },
+    {
+        "callsign": "LA2",
+        "origin_country": "France",
+        "velocity": 12.86,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AXY760G",
+        "origin_country": "Malta",
+        "velocity": 5.14,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "TOM8FG",
+        "origin_country": "United Kingdom",
+        "velocity": 245.25,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "SFY5LW",
+        "origin_country": "United Kingdom",
+        "velocity": 59.82,
+        "altitude": 1524.0
+    },
+    {
+        "callsign": "EWG16F",
+        "origin_country": "Germany",
+        "velocity": 254.61,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "BAW695",
+        "origin_country": "United Kingdom",
+        "velocity": 158.76,
+        "altitude": 2697.48
+    },
+    {
+        "callsign": "CAN21",
+        "origin_country": "Italy",
+        "velocity": 93.14,
+        "altitude": 541.02
+    },
+    {
+        "callsign": "CFG2DJ",
+        "origin_country": "Germany",
+        "velocity": 124.9,
+        "altitude": 2628.9
+    },
+    {
+        "callsign": "CAN8",
+        "origin_country": "Italy",
+        "velocity": 74.96,
+        "altitude": 1584.96
+    },
+    {
+        "callsign": "EWG8DR",
+        "origin_country": "Malta",
+        "velocity": 214.59,
+        "altitude": 11269.98
+    },
+    {
+        "callsign": "EWG31B",
+        "origin_country": "Malta",
+        "velocity": 68.03,
+        "altitude": 99.06
+    },
+    {
+        "callsign": "ECA4AB",
+        "origin_country": "Germany",
+        "velocity": 208.21,
+        "altitude": 11574.78
+    },
+    {
+        "callsign": "EWG7PY",
+        "origin_country": "Malta",
+        "velocity": 236.56,
+        "altitude": 10668.0
+    },
+    {
+        "callsign": "SCO737",
+        "origin_country": "Malta",
+        "velocity": 227.32,
+        "altitude": 7315.2
+    },
+    {
+        "callsign": "EDW315D",
+        "origin_country": "Switzerland",
+        "velocity": 68.85,
+        "altitude": 777.24
+    },
+    {
+        "callsign": "AFR706",
+        "origin_country": "France",
+        "velocity": 253.97,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "VJT765",
+        "origin_country": "Malta",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "N302JG",
+        "origin_country": "United States",
+        "velocity": 146.45,
+        "altitude": 2948.94
+    },
+    {
+        "callsign": "GLEOS",
+        "origin_country": "United Kingdom",
+        "velocity": 40.9,
+        "altitude": 121.92
+    },
+    {
+        "callsign": "BCS844",
+        "origin_country": "Bulgaria",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "",
+        "origin_country": "Switzerland",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "AFR1703",
+        "origin_country": "France",
+        "velocity": 8.23,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "EXS64RW",
+        "origin_country": "United Kingdom",
+        "velocity": 224.78,
+        "altitude": 9723.12
+    },
+    {
+        "callsign": "SWR2GX",
+        "origin_country": "Switzerland",
+        "velocity": 228.22,
+        "altitude": 7795.26
+    },
+    {
+        "callsign": "SWR438A",
+        "origin_country": "Switzerland",
+        "velocity": 257.23,
+        "altitude": 9456.42
+    },
+    {
+        "callsign": "KMM102",
+        "origin_country": "Malta",
+        "velocity": 178.97,
+        "altitude": 8404.86
+    },
+    {
+        "callsign": "VLG8473",
+        "origin_country": "Spain",
+        "velocity": 229.72,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "DLH8RV",
+        "origin_country": "Germany",
+        "velocity": 222.39,
+        "altitude": 7132.32
+    },
+    {
+        "callsign": "OCN600",
+        "origin_country": "Germany",
+        "velocity": 161.15,
+        "altitude": 6271.26
+    },
+    {
+        "callsign": "FGCRU",
+        "origin_country": "France",
+        "velocity": 51.49,
+        "altitude": 335.28
+    },
+    {
+        "callsign": "TOM1KD",
+        "origin_country": "United Kingdom",
+        "velocity": 229.29,
+        "altitude": 11277.6
+    },
+    {
+        "callsign": "SWR80K",
+        "origin_country": "Switzerland",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "SWR",
+        "origin_country": "Switzerland",
+        "velocity": 0.0,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "DMZDK",
+        "origin_country": "Germany",
+        "velocity": 86.38,
+        "altitude": 1516.38
+    },
+    {
+        "callsign": "AFR26GU",
+        "origin_country": "France",
+        "velocity": 221.82,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "AFR28WV",
+        "origin_country": "France",
+        "velocity": 143.01,
+        "altitude": 3345.18
+    },
+    {
+        "callsign": "AFR49CZ",
+        "origin_country": "France",
+        "velocity": 246.03,
+        "altitude": 10363.2
+    },
+    {
+        "callsign": "AFR7525",
+        "origin_country": "France",
+        "velocity": 158.49,
+        "altitude": 3208.02
+    },
+    {
+        "callsign": "AFR33EP",
+        "origin_country": "France",
+        "velocity": 238.96,
+        "altitude": 9753.6
+    },
+    {
+        "callsign": "AFR21MU",
+        "origin_country": "France",
+        "velocity": 166.97,
+        "altitude": 4175.76
+    },
+    {
+        "callsign": "RYR5CW",
+        "origin_country": "Ireland",
+        "velocity": 244.97,
+        "altitude": 10972.8
+    },
+    {
+        "callsign": "AFR93YQ",
+        "origin_country": "France",
+        "velocity": 20.58,
+        "altitude": 0.0
+    },
+    {
+        "callsign": "ASL85C",
+        "origin_country": "Bulgaria",
+        "velocity": 204.79,
+        "altitude": 10972.8
     }
 ]
