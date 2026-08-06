@@ -1,7 +1,8 @@
 import json
 import os
-from SRC.base_storage import BaseStorage
+
 from SRC.aircraft import Aircraft
+from SRC.base_storage import BaseStorage
 
 
 class JSONStorage(BaseStorage):
@@ -17,28 +18,26 @@ class JSONStorage(BaseStorage):
     def _read_file(self) -> list:
         """Вспомогательный метод для чтения сырых данных из файла."""
         try:
-            with open(self.file_path, 'r', encoding='utf-8') as f:
+            with open(self.file_path, "r", encoding="utf-8") as f:
                 return json.load(f)
         except json.JSONDecodeError:
             return []
 
     def _save_to_file(self, data: list) -> None:
         """Вспомогательный метод для записи данных в файл."""
-        with open(self.file_path, 'w', encoding='utf-8') as f:
+        with open(self.file_path, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=4)
 
     def add_aircraft(self, aircraft: Aircraft) -> None:
         """Добавляет самолет в JSON-файл, избегая дубликатов по позывному."""
         data = self._read_file()
 
-
         aircraft_dict = {
             "callsign": aircraft.callsign,
             "origin_country": aircraft.origin_country,
             "velocity": aircraft.velocity,
-            "altitude": aircraft.altitude
+            "altitude": aircraft.altitude,
         }
-
 
         data = [item for item in data if item["callsign"] != aircraft.callsign]
         data.append(aircraft_dict)
@@ -64,7 +63,7 @@ class JSONStorage(BaseStorage):
                         callsign=item["callsign"],
                         origin_country=item["origin_country"],
                         velocity=item["velocity"],
-                        altitude=item["altitude"]
+                        altitude=item["altitude"],
                     )
                 )
         return filtered_aircrafts
@@ -74,9 +73,9 @@ class JSONStorage(BaseStorage):
         data = self._read_file()
 
         new_data = [
-            item for item in data
+            item
+            for item in data
             if not all(item.get(key) == value for key, value in criteria.items())
         ]
 
         self._save_to_file(new_data)
-

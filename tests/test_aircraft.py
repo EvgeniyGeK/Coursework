@@ -1,6 +1,6 @@
 import pytest
-from SRC.aircraft import Aircraft
 
+from SRC.aircraft import Aircraft
 
 
 def test_aircraft_initialization_success(fast_plane):
@@ -17,16 +17,22 @@ def test_aircraft_invalid_types():
         Aircraft(callsign=123, origin_country="Russia", velocity=200.0, altitude=5000.0)
 
     with pytest.raises(TypeError, match="Скорость.*должна быть числом"):
-        Aircraft(callsign="SU100", origin_country="Russia", velocity="fast", altitude=5000.0)
+        Aircraft(
+            callsign="SU100", origin_country="Russia", velocity="fast", altitude=5000.0
+        )
 
 
 def test_aircraft_invalid_values():
     """Проверяет, что сеттеры выбрасывают ValueError при некорректных значениях."""
     with pytest.raises(ValueError, match="Скорость полета не может быть отрицательной"):
-        Aircraft(callsign="SU100", origin_country="Russia", velocity=-50.0, altitude=5000.0)
+        Aircraft(
+            callsign="SU100", origin_country="Russia", velocity=-50.0, altitude=5000.0
+        )
 
     with pytest.raises(ValueError, match="Указана некорректная отрицательная высота"):
-        Aircraft(callsign="SU100", origin_country="Russia", velocity=200.0, altitude=-999.0)
+        Aircraft(
+            callsign="SU100", origin_country="Russia", velocity=200.0, altitude=-999.0
+        )
 
 
 def test_aircraft_none_handling():
@@ -38,14 +44,11 @@ def test_aircraft_none_handling():
     assert plane.altitude == 0.0
 
 
-
-
 def test_aircraft_comparison_by_speed(fast_plane, slow_plane):
     """Тест встроенных магических методов сравнения (по скорости)."""
     assert fast_plane > slow_plane
     assert slow_plane < fast_plane
     assert not (fast_plane == slow_plane)
-
 
     plane_same_speed = Aircraft("C3", "Germany", 300.0, 1000.0)
     assert fast_plane == plane_same_speed

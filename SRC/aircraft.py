@@ -4,7 +4,9 @@ class Aircraft:
     Содержит валидацию данных и методы сравнения.
     """
 
-    def __init__(self, callsign: str, origin_country: str, velocity: float, altitude: float):
+    def __init__(
+        self, callsign: str, origin_country: str, velocity: float, altitude: float
+    ):
 
         self.callsign = callsign
         self.origin_country = origin_country
@@ -73,8 +75,9 @@ class Aircraft:
     def _verify_type(other):
         """Вспомогательный метод для проверки, что мы сравниваем самолет с самолетом."""
         if not isinstance(other, Aircraft):
-            raise TypeError(f"Невозможно сравнить объект Aircraft с объектом типа {type(other)}")
-
+            raise TypeError(
+                f"Невозможно сравнить объект Aircraft с объектом типа {type(other)}"
+            )
 
     def __eq__(self, other) -> bool:
         """Проверка на равенство скоростей."""
@@ -91,13 +94,12 @@ class Aircraft:
         self._verify_type(other)
         return self.velocity <= other.velocity
 
-
-    def is_higher_than(self, other: 'Aircraft') -> bool:
+    def is_higher_than(self, other: "Aircraft") -> bool:
         """Возвращает True, если текущий самолет летит выше, чем other."""
         self._verify_type(other)
         return self.altitude > other.altitude
 
-    def is_lower_than(self, other: 'Aircraft') -> bool:
+    def is_lower_than(self, other: "Aircraft") -> bool:
         """Возвращает True, если текущий самолет летит ниже, чем other."""
         self._verify_type(other)
         return self.altitude < other.altitude
@@ -109,4 +111,4 @@ class Aircraft:
             f"Country: {self.origin_country}, "
             f"Speed: {self.velocity} m/s, "
             f"Alt: {self.altitude} m)"
-            )
+        )

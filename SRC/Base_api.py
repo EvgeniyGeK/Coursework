@@ -1,7 +1,6 @@
 from abc import ABC, abstractmethod
 
 
-
 class BaseAPIClient(ABC):
     """
     Абстрактный класс для работы с внешними API сервисами.
@@ -22,4 +21,3 @@ class BaseAPIClient(ABC):
     def get_aircraft_info(self, bbox: dict) -> list:
         """Получение информации о самолетах в заданных координатах."""
         pass
-

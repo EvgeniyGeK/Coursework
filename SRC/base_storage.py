@@ -1,5 +1,7 @@
 from abc import ABC, abstractmethod
+
 from SRC.aircraft import Aircraft
+
 
 class BaseStorage(ABC):
     """Абстрактный класс для управления хранилищем данных о самолетах."""
