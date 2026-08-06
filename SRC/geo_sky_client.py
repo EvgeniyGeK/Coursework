@@ -18,22 +18,24 @@ class GeoSkyClient(BaseAPIClient):
         }
 
     def connect(self) -> bool:
-        """Упрощенная проверка доступности API."""
+        """Проверяет доступность сетевых ресурсов."""
         try:
-            res_geo = requests.get("https://nominatim.openstreetmap.org/status", headers=self.headers, timeout=5)
 
-            return res_geo.status_code == 200
+            response = requests.get(
+                "https://openstreetmap.org",
+                headers=self.headers,
+                timeout=4
+            )
+            return response.status_code == 200
         except requests.RequestException:
 
-            print("[Заглушка] Сеть недоступна, но мы продолжаем работу...")
-            return True
+            return False
 
     def get_country_coordinates(self, country_name: str) -> dict:
         """
         Ищет страну через Nominatim и возвращает ограничивающую рамку (Bounding Box).
         """
-        # ЗАПАСНОЙ ВАРИАНТ (ЖЕСТКОЕ КЭШИРОВАНИЕ ДЛЯ ПОПУЛЯРНЫХ СТРАН НА СЛУЧАЙ БЛОКИРОВКИ API)
-        # Если сервер лежит или выдает 406, программа мгновенно подставит готовые координаты
+
         fallback_coordinates = {
             "france": {"lamin": 41.3, "lamax": 51.1, "lomin": -5.1, "lomax": 9.6},
             "switzerland": {"lamin": 45.8, "lamax": 47.8, "lomin": 5.9, "lomax": 10.5},
@@ -47,7 +49,7 @@ class GeoSkyClient(BaseAPIClient):
                 "limit": 1
             }
 
-            # Делаем запрос к правильному эндпоинту с имитацией браузера
+
             response = requests.get(self.nominatim_url, params=params, headers=self.headers, timeout=5)
             response.raise_for_status()
 
@@ -63,12 +65,12 @@ class GeoSkyClient(BaseAPIClient):
         except Exception as e:
             print(f"[Инфо] Сетевой запрос к Nominatim не удался ({e}). Используем резервный гео-декодер...")
 
-        # Если сеть выдала ошибку, ищем страну в нашем словаре-заглушке
+
         country_key = country_name.lower().strip()
         if country_key in fallback_coordinates:
             return fallback_coordinates[country_key]
 
-        # Если страны нет в заглушке, даем дефолтный box центральной Европы, чтобы программа пошла дальше
+
         print(f"[Внимание] Координаты для '{country_name}' не найдены в кэше. Применен дефолтный сектор.")
         return {"lamin": 45.0, "lamax": 50.0, "lomin": 5.0, "lomax": 15.0}
 
