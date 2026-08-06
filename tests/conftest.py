@@ -1,6 +1,8 @@
 import pytest
+import os
 from SRC.geo_sky_client import GeoSkyClient
 from SRC.aircraft import Aircraft
+from SRC.json_storage import JSONStorage
 
 @pytest.fixture
 def api_client():
@@ -16,4 +18,13 @@ def fast_plane():
 def slow_plane():
     """Фикстура медленного самолета для тестов сравнения."""
     return Aircraft(callsign="B2", origin_country="Switzerland", velocity=150.0, altitude=12000.0)
+
+@pytest.fixture
+def test_storage(tmp_path):
+    """Фикстура для создания временного JSON-хранилища."""
+    # Создаем путь к временному файлу в изолированной папке
+    file_path = tmp_path / "test_aircrafts.json"
+    storage = JSONStorage(file_path=str(file_path))
+    return storage
+
 
