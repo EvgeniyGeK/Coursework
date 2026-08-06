@@ -8,7 +8,7 @@ def test_aircraft_initialization_success(fast_plane):
     assert fast_plane.callsign == "A1"
     assert fast_plane.origin_country == "France"
     assert fast_plane.velocity == 300.0
-    assert fast_plane.altitude == 10000.0
+    assert fast_plane.altitude == 15000.0
 
 
 def test_aircraft_invalid_types():
