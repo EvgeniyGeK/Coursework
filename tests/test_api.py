@@ -1,4 +1,5 @@
 from unittest.mock import MagicMock, patch
+from SRC.geo_sky_client import GeoSkyClient
 
 import pytest
 import requests

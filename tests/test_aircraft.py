@@ -61,6 +61,7 @@ def test_aircraft_comparison_by_altitude(fast_plane, slow_plane):
 
 
 def test_comparison_invalid_type_error(fast_plane):
-    """Проверяет, что при попытке сравнить самолет с другим типом данных падает ошибка."""
+    """Проверяет, что при попытке сравнить самолет
+    с другим типом данных падает ошибка."""
     with pytest.raises(TypeError, match="not supported between instances"):
         _ = fast_plane > "какая-то строка вместо самолета"

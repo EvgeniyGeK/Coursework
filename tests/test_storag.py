@@ -49,7 +49,8 @@ def test_delete_aircraft_by_criteria(test_storage, fast_plane, slow_plane):
 
 
 def test_add_aircraft_overwrites_duplicate(test_storage, fast_plane):
-    """Проверяет, что при добавлении самолета с уже существующим позывным данные обновляются, а не дублируются."""
+    """Проверяет, что при добавлении самолета с уже существующим позывным
+       данные обновляются, а не дублируются."""
     test_storage.add_aircraft(fast_plane)
 
     updated_plane = Aircraft(
