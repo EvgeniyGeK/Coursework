@@ -20,7 +20,8 @@ def test_storage_creates_file_if_not_exists(tmp_path):
 
 
 def test_storage_handles_corrupted_json(tmp_path, fast_plane):
-    """Проверяет, что при поврежденном JSON-файле хранилище не падает, а возвращает пустой список."""
+    """Проверяет, что при поврежденном JSON-файле
+    хранилище не падает, а возвращает пустой список."""
     file_path = tmp_path / "corrupted.json"
 
     with open(file_path, "w", encoding="utf-8") as f:
@@ -35,7 +36,7 @@ def test_storage_handles_corrupted_json(tmp_path, fast_plane):
 
 
 def test_storage_saves_utf8_correctly(test_storage):
-    """Проверяет, что кириллица (например, название страны) корректно сохраняется в UTF-8 без кодоввроде \u0430."""
+    """Проверяет, что кириллица корректно сохраняется в UTF-8 без кодоввроде \u0430."""
     russian_plane = Aircraft(
         callsign="SU100", origin_country="Россия", velocity=250.0, altitude=11000.0
     )

@@ -9,6 +9,8 @@ readme = "README.md"
 python = "^3.13"
 requests = "^2.34.2"
 base-api = "^0.1.1"
+psycopg2-binary = "^2.9.12"
+pytest = "^9.1.1"
 
 [build-system]
 requires = ["poetry-core"]
@@ -19,7 +21,8 @@ dev = [
     "black (>=26.5.1,<27.0.0)",
     "isort (>=8.0.1,<9.0.0)",
     "mypy (>=2.3.0,<3.0.0)",
-    "flake8 (>=7.3.0,<8.0.0)"
+    "flake8 (>=7.3.0,<8.0.0)",
+    "pytest-cov (>=7.1.0,<8.0.0)"
 ]
 [tool.black]
 line-length = 88
